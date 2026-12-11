@@ -48,7 +48,8 @@
     "debug:fill-hit-dex": "tsx fill-hit-dex-debug.ts",
     "sync": "tsx sync-sets.ts",
     "validate:opening-storage": "tsx validate-opening-history-storage.ts",
-    "validate:hit-dex-quota": "tsx validate-hit-dex-storage-quota.ts"
+    "validate:hit-dex-quota": "tsx validate-hit-dex-storage-quota.ts",
+    "build:m7": "tsx build-m7-wave-seeker.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1045.0",

@@ -65,6 +65,8 @@ export const EXPANSION_MONSTER_WEIGHTS: Record<string, Record<string, number>> =
   'm4-ninja-spinner': { SR: 70.7, SAR: 28, UR: 1.3 },
   'm5-abyss-eye': { SR: 71.1, SAR: 28, UR: 0.9 },
   'm6-storm-emerald': { SR: 72.6, SAR: 26, UR: 1.4 },
+  // 일본 120박스 집계(SAR 32장=26.67%, MUR 2장=1.67%) 차용 잠정치. 단일 블로그 집계이며 페이지별 SAR 수가 불일치한다.
+  'm7-wave-seeker': { SR: 71.66, SAR: 26.67, UR: 1.67 },
   'm-nihil-zero': { SR: 70.7, SAR: 28, UR: 1.3 },
   'm-inferno-x': { SR: 70.4, SAR: 28, UR: 1.6 },
   'm-mega-brave': { SR: 70.1, SAR: 28, UR: 1.9 },
@@ -1249,6 +1251,8 @@ export const MEGA_AR_COUNT = 3;
 
 const MEGA_RR_EXTRA_RATES: Record<string, number> = {
   'm6-storm-emerald': 0,
+  // 일본 120박스 집계의 RR 480장=박스당 정확히 4장
+  'm7-wave-seeker': 0,
 };
 
 export function getMegaRrExtraRate(setCode?: string): number {
@@ -1260,6 +1264,8 @@ export const MEGA_MAIN_SR_NUMBER_RANGES: Record<string, Array<[number, number]>>
   'm4-ninja-spinner': [[96, 103], [108, 111]],
   'm5-abyss-eye': [[94, 101], [108, 111]],
   'm6-storm-emerald': [[89, 96], [100, 103]],
+  // 포켓몬 SR 91~98 + 서포트 SR 101~103. 99·100·104~107은 비서포트 트레이너즈/에너지 SR 고정 슬롯.
+  'm7-wave-seeker': [[91, 98], [101, 103]],
   'm-nihil-zero': [[93, 100], [105, 108]],
   'm-inferno-x': [[93, 100], [105, 107]],
   'm-mega-brave': [[76, 80], [85, 86]],

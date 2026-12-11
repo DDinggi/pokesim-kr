@@ -1,0 +1,77 @@
+{
+ "set": "m7-wave-seeker",
+ "created": "2026-12-11",
+ "caveat": "모든 수치는 일본판 비공식 집계이며 한국판 공식 봉입률이 아니다. WebFetch 요약본 기반이므로 원문 재확인이 필요한 항목은 needs_recheck=true.",
+ "korean_product": {
+  "url": "https://pokemoncard.co.kr/card/1004",
+  "release_date": "2026-12-23",
+  "pack_price_krw": 1500,
+  "box_price_krw": 45000,
+  "pack_size": 5,
+  "box_size": 30,
+  "verified_by": "공식 상품 페이지 직접 조회(2026-12-11)"
+ },
+ "japan_release": {
+  "date": "2026-11-27",
+  "total_cards": 114,
+  "breakdown": {
+   "N": 78,
+   "AR": 12,
+   "RR": 8,
+   "SR": 17,
+   "SAR": 6,
+   "MUR": 1
+  }
+ },
+ "observations": [
+  {
+   "id": "pokelog-120box-sar-detail",
+   "url": "https://lifematome.blog/pokecahadou-sar/",
+   "boxes": 120,
+   "packs": 3600,
+   "sar_total": 32,
+   "sar_by_card": {
+    "maxie": 6,
+    "mega_lucario_z": 5,
+    "mega_garchomp_z": 6,
+    "mega_absol_z": 5,
+    "korrina": 5,
+    "mega_klara_floette(오기 의심: yuyu-tei 기준 SAR는 심보러)": 5
+   },
+   "ar_per_box": 3,
+   "rr_per_box": 4,
+   "two_hit_boxes_sr_plus_sar": 6,
+   "needs_recheck": true
+  },
+  {
+   "id": "pokelog-120box-mur",
+   "url": "https://lifematome.blog/pokecahadou-mur-fuuryuu/",
+   "boxes": 120,
+   "mur_total": 2,
+   "mur_cartons": [
+    3,
+    8
+   ],
+   "needs_recheck": true
+  },
+  {
+   "id": "pokelog-120box-sar-fuunyuu",
+   "url": "https://lifematome.blog/pokecahadou-sar-fuunyuu/",
+   "boxes": 120,
+   "sar_total_reported": 24,
+   "sr_total_reported": 246,
+   "note": "위 SAR 32장과 불일치. 기본 모델에는 사용하지 않음",
+   "needs_recheck": true
+  }
+ ],
+ "model_decision": {
+  "sar": 26.67,
+  "mur": 1.67,
+  "sr_main_remainder": 71.66,
+  "ar_fixed": 3,
+  "rr_fixed": 4,
+  "rr_extra_rate": 0,
+  "extra_sr_rate": 0.1,
+  "rationale": "종류별 SAR 내역이 합계 32와 일치하는 페이지를 채택. 불일치 페이지와의 차이는 SAR 24 vs 32(20% vs 26.7%)."
+ }
+}

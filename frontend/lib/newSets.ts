@@ -1,4 +1,9 @@
 const LATEST_SIM_SET_CODES = [
+  'm7-wave-seeker',
+] as const;
+
+// 직전 업데이트(2026-11-08): 최근 두 차례 업데이트만 NEW 탭에 모은다.
+const PREVIOUS_SIM_SET_CODES = [
   'cp3-pokekyun-collection',
   'xy8-red-flash',
   'xy8-blue-shock',
@@ -7,14 +12,12 @@ const LATEST_SIM_SET_CODES = [
 
 export const NEW_SIM_SET_CODES = [
   ...LATEST_SIM_SET_CODES,
-  'smp2-detective-pikachu',
-  's8a-25th-anniversary',
-  'xy6-emerald-break',
+  ...PREVIOUS_SIM_SET_CODES,
 ] as const;
 
-export const LATEST_SET_UPDATE_LABEL = 'NEW · 11/8';
-export const LATEST_SET_UPDATE_TITLE = '신규 세트 4종 추가';
-export const LATEST_SET_UPDATE_SETS = '밴디트링 · 푸른 충격 · 붉은 섬광 · 포켓심쿵 컬렉션';
+export const LATEST_SET_UPDATE_LABEL = 'NEW · 12/11';
+export const LATEST_SET_UPDATE_TITLE = '신규 세트 1종 추가';
+export const LATEST_SET_UPDATE_SETS = '파동시커';
 
 const NEW_SIM_SET_CODE_SET = new Set<string>(NEW_SIM_SET_CODES);
 const LATEST_SIM_SET_CODE_SET = new Set<string>(LATEST_SIM_SET_CODES);

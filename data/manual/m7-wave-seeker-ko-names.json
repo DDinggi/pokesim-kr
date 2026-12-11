@@ -1,0 +1,923 @@
+{
+ "set": "m7-wave-seeker",
+ "created": "2026-12-11",
+ "purpose": "한국 공식 DB 등록 전 임시 한국어 이름. status가 provisional이면 12/23 이후 공식 이름으로 교체.",
+ "sources": [
+  "https://www.arvotcg.com/cards/packs/m7 (번호·일본어명 대응, 자동 번역 한국어)",
+  "https://topload.fun/blog/pokemon-m7-hadou-seeker-guide"
+ ],
+ "cards": [
+  {
+   "number": 1,
+   "rarity_jp": "C",
+   "name_ko": "모다피",
+   "name_jp": "マダツボミ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 2,
+   "rarity_jp": "C",
+   "name_ko": "우츠동",
+   "name_jp": "ウツドン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 3,
+   "rarity_jp": "U",
+   "name_ko": "우츠보트",
+   "name_jp": "ウツボット",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 4,
+   "rarity_jp": "C",
+   "name_ko": "왕자리",
+   "name_jp": "ヤンヤンマ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 5,
+   "rarity_jp": "U",
+   "name_ko": "메가자리",
+   "name_jp": "メガヤンマ",
+   "status": "verified-species",
+   "note": "기존 한국판 M2a의 메가자리 ex로 대조"
+  },
+  {
+   "number": 6,
+   "rarity_jp": "C",
+   "name_ko": "나무지기",
+   "name_jp": "キモリ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 7,
+   "rarity_jp": "C",
+   "name_ko": "나무돌이",
+   "name_jp": "ジュプトル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 8,
+   "rarity_jp": "RR",
+   "name_ko": "나무킹 ex",
+   "name_jp": "ジュカインex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 9,
+   "rarity_jp": "C",
+   "name_ko": "딱정곤",
+   "name_jp": "カブルモ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 10,
+   "rarity_jp": "C",
+   "name_ko": "쪼마리",
+   "name_jp": "チョボマキ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 11,
+   "rarity_jp": "U",
+   "name_ko": "어지리더",
+   "name_jp": "アギルダー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 12,
+   "rarity_jp": "C",
+   "name_ko": "식스테일",
+   "name_jp": "ロコン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 13,
+   "rarity_jp": "U",
+   "name_ko": "나인테일",
+   "name_jp": "キュウコン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 14,
+   "rarity_jp": "C",
+   "name_ko": "꼬부기",
+   "name_jp": "ゼニガメ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 15,
+   "rarity_jp": "C",
+   "name_ko": "어니부기",
+   "name_jp": "カメール",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 16,
+   "rarity_jp": "R",
+   "name_ko": "거북왕",
+   "name_jp": "カメックス",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 17,
+   "rarity_jp": "C",
+   "name_ko": "우파",
+   "name_jp": "ウパー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 18,
+   "rarity_jp": "U",
+   "name_ko": "누오",
+   "name_jp": "ヌオー",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 19,
+   "rarity_jp": "C",
+   "name_ko": "브이젤",
+   "name_jp": "ブイゼル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 20,
+   "rarity_jp": "RR",
+   "name_ko": "플로젤 ex",
+   "name_jp": "フローゼルex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 21,
+   "rarity_jp": "C",
+   "name_ko": "프리지오",
+   "name_jp": "フリージオ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 22,
+   "rarity_jp": "C",
+   "name_ko": "춤추새",
+   "name_jp": "オドリドリ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 23,
+   "rarity_jp": "C",
+   "name_ko": "빠모",
+   "name_jp": "パモ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 24,
+   "rarity_jp": "C",
+   "name_ko": "빠모트",
+   "name_jp": "パモット",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 25,
+   "rarity_jp": "R",
+   "name_ko": "빠르모트",
+   "name_jp": "パーモット",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 26,
+   "rarity_jp": "C",
+   "name_ko": "네이티",
+   "name_jp": "ネイティ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 27,
+   "rarity_jp": "U",
+   "name_ko": "네이티오",
+   "name_jp": "ネイティオ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 28,
+   "rarity_jp": "C",
+   "name_ko": "요가랑",
+   "name_jp": "アサナン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 29,
+   "rarity_jp": "U",
+   "name_ko": "요가램",
+   "name_jp": "チャーレム",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 30,
+   "rarity_jp": "RR",
+   "name_ko": "메가앱솔Z ex",
+   "name_jp": "メガアブソルZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 31,
+   "rarity_jp": "RR",
+   "name_ko": "심보러 ex",
+   "name_jp": "シンボラーex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 32,
+   "rarity_jp": "C",
+   "name_ko": "메로엣타",
+   "name_jp": "メロエッタ",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 33,
+   "rarity_jp": "R",
+   "name_ko": "하랑우탄",
+   "name_jp": "ヤレユータン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 34,
+   "rarity_jp": "C",
+   "name_ko": "몸지브림",
+   "name_jp": "ミブリム",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 35,
+   "rarity_jp": "C",
+   "name_ko": "손지브림",
+   "name_jp": "テブリム",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 36,
+   "rarity_jp": "U",
+   "name_ko": "브리무음",
+   "name_jp": "ブリムオン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 37,
+   "rarity_jp": "C",
+   "name_ko": "알통몬",
+   "name_jp": "ワンリキー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 38,
+   "rarity_jp": "C",
+   "name_ko": "근육몬",
+   "name_jp": "ゴーリキー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 39,
+   "rarity_jp": "U",
+   "name_ko": "괴력몬",
+   "name_jp": "カイリキー",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 40,
+   "rarity_jp": "C",
+   "name_ko": "카포에라",
+   "name_jp": "カポエラー",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 41,
+   "rarity_jp": "C",
+   "name_ko": "톱치",
+   "name_jp": "ナックラー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 42,
+   "rarity_jp": "C",
+   "name_ko": "미꾸리",
+   "name_jp": "ドジョッチ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 43,
+   "rarity_jp": "U",
+   "name_ko": "메깅",
+   "name_jp": "ナマズン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 44,
+   "rarity_jp": "C",
+   "name_ko": "리오르",
+   "name_jp": "リオル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 45,
+   "rarity_jp": "C",
+   "name_ko": "던지미",
+   "name_jp": "ナゲキ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 46,
+   "rarity_jp": "U",
+   "name_ko": "루차불",
+   "name_jp": "ルチャブル",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 47,
+   "rarity_jp": "U",
+   "name_ko": "대여르",
+   "name_jp": "タイレーツ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 48,
+   "rarity_jp": "C",
+   "name_ko": "치고마",
+   "name_jp": "ダクマ",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 49,
+   "rarity_jp": "R",
+   "name_ko": "일격 우라오스",
+   "name_jp": "いちげきウーラオス",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 50,
+   "rarity_jp": "R",
+   "name_ko": "연격 우라오스",
+   "name_jp": "れんげきウーラオス",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 51,
+   "rarity_jp": "C",
+   "name_ko": "오케이징",
+   "name_jp": "マーイーカ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 52,
+   "rarity_jp": "U",
+   "name_ko": "칼라마네로",
+   "name_jp": "カラマネロ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 53,
+   "rarity_jp": "C",
+   "name_ko": "초롱순",
+   "name_jp": "キラーメ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 54,
+   "rarity_jp": "RR",
+   "name_ko": "메가킬라플로르 ex",
+   "name_jp": "メガキラフロルex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 55,
+   "rarity_jp": "R",
+   "name_ko": "딩루",
+   "name_jp": "ディンルー",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 56,
+   "rarity_jp": "U",
+   "name_ko": "입치트",
+   "name_jp": "クチート",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 57,
+   "rarity_jp": "RR",
+   "name_ko": "메가루카리오Z ex",
+   "name_jp": "メガルカリオZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 58,
+   "rarity_jp": "U",
+   "name_ko": "슈바르고",
+   "name_jp": "シュバルゴ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 59,
+   "rarity_jp": "RR",
+   "name_ko": "토게데마루 ex",
+   "name_jp": "トゲデマルex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 60,
+   "rarity_jp": "C",
+   "name_ko": "부르롱",
+   "name_jp": "ブロロン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 61,
+   "rarity_jp": "R",
+   "name_ko": "부르르룸",
+   "name_jp": "ブロロローム",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 62,
+   "rarity_jp": "C",
+   "name_ko": "꿈트렁",
+   "name_jp": "ミミズズ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 63,
+   "rarity_jp": "C",
+   "name_ko": "비브라바",
+   "name_jp": "ビブラーバ",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 64,
+   "rarity_jp": "U",
+   "name_ko": "플라이곤",
+   "name_jp": "フライゴン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 65,
+   "rarity_jp": "C",
+   "name_ko": "딥상어동",
+   "name_jp": "フカマル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 66,
+   "rarity_jp": "C",
+   "name_ko": "한바이트",
+   "name_jp": "ガバイト",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 67,
+   "rarity_jp": "RR",
+   "name_ko": "메가한카리아스Z ex",
+   "name_jp": "メガガブリアスZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 68,
+   "rarity_jp": "U",
+   "name_ko": "할비롱",
+   "name_jp": "ジジーロン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 69,
+   "rarity_jp": "C",
+   "name_ko": "나옹",
+   "name_jp": "ニャース",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 70,
+   "rarity_jp": "U",
+   "name_ko": "페르시온",
+   "name_jp": "ペルシアン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 71,
+   "rarity_jp": "U",
+   "name_ko": "켈리몬",
+   "name_jp": "カクレオン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 72,
+   "rarity_jp": "C",
+   "name_ko": "먹고자",
+   "name_jp": "ゴンベ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 73,
+   "rarity_jp": "R",
+   "name_ko": "레지기가스",
+   "name_jp": "レジギガス",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 74,
+   "rarity_jp": "U",
+   "name_ko": "키즈나의 타스키",
+   "name_jp": "きずなのタスキ",
+   "status": "provisional",
+   "note": "자동 음역. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 75,
+   "rarity_jp": "U",
+   "name_ko": "코르니의 진심",
+   "name_jp": "コルニの本気",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 76,
+   "rarity_jp": "U",
+   "name_ko": "맥실러의 열혈",
+   "name_jp": "マキシの熱血",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 77,
+   "rarity_jp": "U",
+   "name_ko": "리포터",
+   "name_jp": "レポーター",
+   "status": "provisional",
+   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 78,
+   "rarity_jp": "U",
+   "name_ko": "파이트 아레나",
+   "name_jp": "ファイトアリーナ",
+   "status": "provisional",
+   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 79,
+   "rarity_jp": "AR",
+   "name_ko": "모다피",
+   "name_jp": "マダツボミ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 80,
+   "rarity_jp": "AR",
+   "name_ko": "나인테일",
+   "name_jp": "キュウコン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 81,
+   "rarity_jp": "AR",
+   "name_ko": "거북왕",
+   "name_jp": "カメックス",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 82,
+   "rarity_jp": "AR",
+   "name_ko": "브이젤",
+   "name_jp": "ブイゼル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 83,
+   "rarity_jp": "AR",
+   "name_ko": "하랑우탄",
+   "name_jp": "ヤレユータン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 84,
+   "rarity_jp": "AR",
+   "name_ko": "브리무음",
+   "name_jp": "ブリムオン",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 85,
+   "rarity_jp": "AR",
+   "name_ko": "리오르",
+   "name_jp": "リオル",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 86,
+   "rarity_jp": "AR",
+   "name_ko": "루차불",
+   "name_jp": "ルチャブル",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 87,
+   "rarity_jp": "AR",
+   "name_ko": "대여르",
+   "name_jp": "タイレーツ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 88,
+   "rarity_jp": "AR",
+   "name_ko": "초롱순",
+   "name_jp": "キラーメ",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 89,
+   "rarity_jp": "AR",
+   "name_ko": "페르시온",
+   "name_jp": "ペルシアン",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 90,
+   "rarity_jp": "AR",
+   "name_ko": "레지기가스",
+   "name_jp": "レジギガス",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 91,
+   "rarity_jp": "SR",
+   "name_ko": "나무킹 ex",
+   "name_jp": "ジュカインex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 92,
+   "rarity_jp": "SR",
+   "name_ko": "플로젤 ex",
+   "name_jp": "フローゼルex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 93,
+   "rarity_jp": "SR",
+   "name_ko": "메가앱솔Z ex",
+   "name_jp": "メガアブソルZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 94,
+   "rarity_jp": "SR",
+   "name_ko": "심보러 ex",
+   "name_jp": "シンボラーex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 95,
+   "rarity_jp": "SR",
+   "name_ko": "메가킬라플로르 ex",
+   "name_jp": "メガキラフロルex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 96,
+   "rarity_jp": "SR",
+   "name_ko": "메가루카리오Z ex",
+   "name_jp": "メガルカリオZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 97,
+   "rarity_jp": "SR",
+   "name_ko": "토게데마루 ex",
+   "name_jp": "トゲデマルex",
+   "status": "verified-species",
+   "note": "기존 한국판 카드 이름으로 대조한 포켓몬 종명"
+  },
+  {
+   "number": 98,
+   "rarity_jp": "SR",
+   "name_ko": "메가한카리아스Z ex",
+   "name_jp": "メガガブリアスZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 99,
+   "rarity_jp": "SR",
+   "name_ko": "포켓기어3.0",
+   "name_jp": "ポケギア3.0",
+   "status": "verified-existing-korean-card",
+   "note": "기존 한국판 카드(sm9a-night-unison, sv11b-black-bolt 등)와 동일 이름"
+  },
+  {
+   "number": 100,
+   "rarity_jp": "SR",
+   "name_ko": "키즈나의 타스키",
+   "name_jp": "きずなのタスキ",
+   "status": "provisional",
+   "note": "자동 음역. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 101,
+   "rarity_jp": "SR",
+   "name_ko": "코르니의 진심",
+   "name_jp": "コルニの本気",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 102,
+   "rarity_jp": "SR",
+   "name_ko": "맥실러의 열혈",
+   "name_jp": "マキシの熱血",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 103,
+   "rarity_jp": "SR",
+   "name_ko": "리포터",
+   "name_jp": "レポーター",
+   "status": "provisional",
+   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 104,
+   "rarity_jp": "SR",
+   "name_ko": "파이트 아레나",
+   "name_jp": "ファイトアリーナ",
+   "status": "provisional",
+   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+  },
+  {
+   "number": 105,
+   "rarity_jp": "SR",
+   "name_ko": "텔레패스 초 에너지",
+   "name_jp": "テレパス超エネルギー",
+   "status": "verified-existing-korean-card",
+   "note": "기존 한국판 m-nihil-zero의 표기(텔레패스)와 동일"
+  },
+  {
+   "number": 106,
+   "rarity_jp": "SR",
+   "name_ko": "섀도 악 에너지",
+   "name_jp": "シャドー悪エネルギー",
+   "status": "verified-existing-korean-card",
+   "note": "기존 한국판 m5-abyss-eye와 동일 이름"
+  },
+  {
+   "number": 107,
+   "rarity_jp": "SR",
+   "name_ko": "마그넷 강철 에너지",
+   "name_jp": "マグネット鋼エネルギー",
+   "status": "verified-existing-korean-card",
+   "note": "기존 한국판 m4-ninja-spinner와 동일 이름(공백 정규화)"
+  },
+  {
+   "number": 108,
+   "rarity_jp": "SAR",
+   "name_ko": "메가앱솔Z ex",
+   "name_jp": "メガアブソルZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 109,
+   "rarity_jp": "SAR",
+   "name_ko": "심보러 ex",
+   "name_jp": "シンボラーex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 110,
+   "rarity_jp": "SAR",
+   "name_ko": "메가루카리오Z ex",
+   "name_jp": "メガルカリオZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 111,
+   "rarity_jp": "SAR",
+   "name_ko": "메가한카리아스Z ex",
+   "name_jp": "メガガブリアスZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 112,
+   "rarity_jp": "SAR",
+   "name_ko": "코르니의 진심",
+   "name_jp": "コルニの本気",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 113,
+   "rarity_jp": "SAR",
+   "name_ko": "맥실러의 열혈",
+   "name_jp": "マキシの熱血",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  },
+  {
+   "number": 114,
+   "rarity_jp": "MUR",
+   "name_ko": "메가루카리오Z ex",
+   "name_jp": "メガルカリオZex",
+   "status": "verified-official-image",
+   "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
+  }
+ ]
+}
