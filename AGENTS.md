@@ -617,7 +617,7 @@ ID 부여된 결정 한 줄 요약. 깊은 이유는 `docs/adr/` 폴더.
 - 인프라: GitHub(branch protection) + Cloudflare Workers(OpenNext) + R2 + Node 22 + pnpm
 - 카드 데이터 수집 파이프라인 (`scripts/` — discover/collect/manual-add/sync/검증). 자세히는
   [docs/card-set-pipeline.md](docs/card-set-pipeline.md)
-- 다중 세트·상품 (현재 **active 108종**, MEGA + SV + 소드실드 + 썬&문 + XY 라인업)
+- 다중 세트·상품 (현재 **active 109종**, MEGA + SV + 소드실드 + 썬&문 + XY 라인업)
 - 박스/팩 시뮬 (`frontend/lib/simulator.ts`, 시드 기반) — 자동/수동/즉시/1팩 모드
 - 럭 점수 + 백분위 (`frontend/lib/luck.ts`) — 등장 운 + **시세 운(가치 운)** 2종
 - 로그인 없이 쓰는 `내 기록` + 선택형 Google 보관 (`frontend/lib/useRecordBackup.ts`, `frontend/lib/recordBackup.ts`) — 누적 운 기록과 힛카드 기록을 한 화면에서 사용하고, 사용자가 보관을 누른 경우에만 로그인한다. 기존 비로그인 기록 이동 선택·기기별 병합·RLS·탈퇴 연쇄 삭제를 적용한다. 상세는 [docs/record-backup.md](docs/record-backup.md)
@@ -875,7 +875,7 @@ main 직접 push 안 함 (실수 방지).
   - 운 점수: 등장 운 + 시세 운(가치 운) 2종
   - 홀로그래픽 효과 (CSS), 세션 누적(localStorage), 박스→박스 트랜지션
   - 카드 이미지 R2 CDN(img.pokesim.kr) + 256/512 WebP variant
-  - active 108종 (MEGA + SV + 소드실드 + 썬&문 + XY 라인업, data/sets-index.json)
+  - active 109종 (MEGA + SV + 소드실드 + 썬&문 + XY 라인업, data/sets-index.json)
   - 데이터 수집/검증 파이프라인 (docs/card-set-pipeline.md)
 
 데이터 보강 메모:
@@ -912,6 +912,8 @@ main 직접 push 안 함 (실수 방지).
 ---
 
 ## 16. 변경 이력
+
+- 2026-12-11 — **MEGA 확장팩 「파동시커」(M7) 추가(한국 발매 2026-12-23 전 임시 구성).** 한국 공식 상품 페이지의 1,500원/45,000원·30팩×5장을 확인했고, 한국 공식 DB 등록 전이라 일본판 114장으로 구성했다. 한국 이름은 공식 소개 이미지·기존 한국판 카드·종명으로 108장을 대조했으며 키즈나의 타스키·리포터·파이트 아레나 3종은 잠정이다. 기본 78장은 일본 공식 DB 렌더링, 고레어 36장은 FullAhead 상품 이미지(저해상도)를 쓰고 워터마크가 있는 yuyu-tei 스캔은 폐기했다. 봉입은 기존 MEGA 모델에 일본 120박스 단일 블로그 집계(SAR 26.67%·MUR 1.67%, 페이지별 불일치 미해소)를 차용한 추정치다. 박스 이미지는 프로젝트 소유자 제공 일러스트다. 공식 등록 후 `collect --merge-by-number`로 한국 이름·이미지를 교체한다. 근거·한계는 [검토표](docs/m7-wave-seeker-review.md). 일본과 팩·박스 구성이 다른 CP4·CP5·CP6은 제외했다. active 109종.
 
 - 2026-12-11 — **힛카드 도감 저장 공간 부족 수정(D-142 보강).** 누적 개봉이 약 1,000박스를 넘으면 개봉 기록이 브라우저 저장 한도를 채워 도감 저장이 조용히 실패하던 문제를 고쳤다. 개봉 기록의 힛카드는 표시·운 계산 필드만 남기고 같은 카드는 장수로 압축하며, 최근 100건보다 오래된 기록은 세트·단위·출처별 누적 기록으로 합친다(스타트 덱 제외). 박스·팩·금액·레어도·힛카드 장수와 서버 보관 합계는 보존한다. 공간 부족 시 상세 카드가 비어 있어도 기록을 합쳐 도감 저장 공간을 확보한다. 박스별 목록은 최근 100박스만 개별 표시하고, 박스·낱팩을 섞어 연 세트의 가치 운 가중평균은 합친 기록 기준으로 약간 달라질 수 있다. `validate:hit-dex-quota`로 한도 직전 1,088박스 상태의 도감 저장과 합계 보존을 검증한다.
 

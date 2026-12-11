@@ -51,6 +51,10 @@ const SET_THEMES: Record<string, { gradient: string; accent: string }> = {
     gradient: 'from-amber-600 via-orange-800 to-slate-950',
     accent: 'text-amber-100',
   },
+  'm7-wave-seeker': {
+    gradient: 'from-sky-600 via-indigo-900 to-slate-950',
+    accent: 'text-sky-200',
+  },
   'm6-storm-emerald': {
     gradient: 'from-emerald-600 via-sky-700 to-slate-950',
     accent: 'text-emerald-200',

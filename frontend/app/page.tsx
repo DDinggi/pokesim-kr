@@ -106,6 +106,7 @@ import mStartDeck100 from '../public/sets/m-start-deck-100.json';
 import m4NinjaSpinner from '../public/sets/m4-ninja-spinner.json';
 import m5AbyssEye from '../public/sets/m5-abyss-eye.json';
 import m6StormEmerald from '../public/sets/m6-storm-emerald.json';
+import m7WaveSeeker from '../public/sets/m7-wave-seeker.json';
 import m6a30thCelebration from '../public/sets/m6a-30th-celebration.json';
 import mNihilZero from '../public/sets/m-nihil-zero.json';
 import mDreamEx from '../public/sets/m-dream-ex.json';
@@ -131,7 +132,7 @@ const mMagikarpSpecialSet = resolveBundleSet(
 const sets: SetMeta[] = [
   // MEGA 시리즈
   m6a30thCelebration,
-  m4NinjaSpinner, m5AbyssEye, m6StormEmerald, mNihilZero, mDreamEx, mInfernoX, mMegaBrave, mMegaSymphonia,
+  m7WaveSeeker, m4NinjaSpinner, m5AbyssEye, m6StormEmerald, mNihilZero, mDreamEx, mInfernoX, mMegaBrave, mMegaSymphonia,
   mStartDeck100,
   mMagikarpSpecialSet,
   // SV 시리즈
