@@ -770,9 +770,14 @@ function SessionByBox({
 }) {
   const [visibleCount, setVisibleCount] = useState(5);
   // 박스 단위 개봉 이벤트를 박스별로(최신 박스가 위) 나눠서 보여준다.
-  const boxRows = session.openingEvents
-    .filter((event) => event.unit === 'box')
-    .map((event, index) => ({ event, boxNo: index + 1 }))
+  // 오래된 기록을 합친 누적 기록은 박스 한 개로 보이지 않도록 목록에서 빼고 번호만 이어 붙인다.
+  const boxEvents = session.openingEvents.filter((event) => event.unit === 'box');
+  const archivedBoxCount = boxEvents
+    .filter((event) => event.archived)
+    .reduce((sum, event) => sum + event.boxCount, 0);
+  const boxRows = boxEvents
+    .filter((event) => !event.archived)
+    .map((event, index) => ({ event, boxNo: archivedBoxCount + index + 1 }))
     .reverse();
 
   if (boxRows.length === 0) return null;

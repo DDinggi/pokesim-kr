@@ -13,6 +13,10 @@ export const OPENING_HISTORY_LOCAL_CHANGE_EVENT = 'pokesim:opening-history-chang
 export const RECENT_OPENING_DETAIL_BOX_LIMIT = 20;
 const MAX_OPENING_SESSION_STORAGE_BYTES = 1_500_000;
 const MAX_RECENT_OPENING_DETAIL_CARDS = 3_000;
+/** 개별 기록으로 남기는 최근 개봉 수. 그보다 오래된 기록은 세트·단위별 누적 기록으로 합친다. */
+export const RECENT_OPENING_EVENT_LIMIT = 100;
+/** 저장 공간이 부족할 때 개별로 남기는 최근 개봉 수. */
+const QUOTA_RECENT_OPENING_EVENT_LIMIT = 20;
 
 let activeOpeningOwnerId: string | null = null;
 
@@ -31,6 +35,10 @@ export interface OpeningEvent {
   krw: number;
   rarityCounts: Record<string, number>;
   hitCards?: Card[];
+  /** 저장 전용: hitCards가 중복 제거된 경우 같은 순서의 장수. 불러올 때 다시 펼친다. */
+  hitCardCounts?: number[];
+  /** 오래된 개봉 여러 건을 세트·단위별로 합친 누적 기록. */
+  archived?: boolean;
 }
 
 export interface OpeningSession {
@@ -59,6 +67,8 @@ function recentOpeningDetailCardCount(session: OpeningSession): number {
   for (let index = session.openingEvents.length - 1; index >= 0; index -= 1) {
     if (boxCount >= RECENT_OPENING_DETAIL_BOX_LIMIT) break;
     const event = session.openingEvents[index];
+    // 합친 누적 기록은 상세 카드를 보관하지 않는다.
+    if (event.archived) break;
     boxCount += Math.max(0, event.boxCount);
     cardCount += Math.max(0, event.cardCount);
     if (cardCount >= MAX_RECENT_OPENING_DETAIL_CARDS) {
@@ -108,30 +118,164 @@ function compactCardForOpeningHistory(card: Card): Card {
   };
 }
 
-function compactOpeningEventForStorage(event: OpeningEvent): OpeningEvent {
-  return {
-    ...event,
-    hitCards: event.hitCards?.map(compactCardForOpeningHistory),
+/** 개봉 기록의 힛카드는 표시·운 계산에 필요한 필드만 남긴다(가격 출처 URL 등 제외). */
+function compactHitCardForStorage(card: Card): Card {
+  const compact: Card = {
+    card_num: card.card_num,
+    number: card.number,
+    name_ko: card.name_ko,
+    rarity: card.rarity,
+    card_type: card.card_type,
+    subtype: null,
+    hp: null,
+    type: null,
+    image_url: card.image_url,
   };
+  if (card.collector_number) compact.collector_number = card.collector_number;
+  if (card.price_ref_krw != null) compact.price_ref_krw = card.price_ref_krw;
+  if (card.price_confidence != null) compact.price_confidence = card.price_confidence;
+  if (card.source_set_code) compact.source_set_code = card.source_set_code;
+  if (card.opening_set_code) compact.opening_set_code = card.opening_set_code;
+  return compact;
+}
+
+function hitCardStorageKey(card: Card): string {
+  return [
+    card.card_num,
+    card.price_ref_krw ?? '',
+    card.price_confidence ?? '',
+    card.source_set_code ?? '',
+    card.opening_set_code ?? '',
+  ].join('|');
+}
+
+function compactOpeningEventForStorage(input: OpeningEvent): OpeningEvent {
+  // 이미 압축된 기록이 다시 들어와도 장수를 잃지 않도록 먼저 펼친다.
+  const event = expandStoredOpeningEvent(input);
+  if (!event.hitCards) return event;
+
+  // 같은 카드는 한 번만 저장하고 장수를 따로 남긴다. 누적 기록에서 저장량이 카드 종류 수로 제한된다.
+  const unique: Card[] = [];
+  const counts: number[] = [];
+  const indexByKey = new Map<string, number>();
+  for (const card of event.hitCards) {
+    const key = hitCardStorageKey(card);
+    const index = indexByKey.get(key);
+    if (index === undefined) {
+      indexByKey.set(key, unique.length);
+      unique.push(compactHitCardForStorage(card));
+      counts.push(1);
+    } else {
+      counts[index] += 1;
+    }
+  }
+
+  const { hitCardCounts: _previousCounts, ...rest } = event;
+  void _previousCounts;
+  return counts.some((count) => count > 1)
+    ? { ...rest, hitCards: unique, hitCardCounts: counts }
+    : { ...rest, hitCards: unique };
+}
+
+function expandStoredOpeningEvent(value: unknown): OpeningEvent {
+  const event = value as OpeningEvent;
+  if (!Array.isArray(event.hitCards) || !Array.isArray(event.hitCardCounts)) return event;
+  if (event.hitCardCounts.length !== event.hitCards.length) {
+    const { hitCardCounts: _ignored, ...rest } = event;
+    void _ignored;
+    return rest;
+  }
+
+  const hitCards: Card[] = [];
+  event.hitCards.forEach((card, index) => {
+    const count = Math.max(1, Math.floor(Number(event.hitCardCounts?.[index]) || 1));
+    for (let i = 0; i < count; i += 1) hitCards.push(card);
+  });
+  const { hitCardCounts: _expanded, ...rest } = event;
+  void _expanded;
+  return { ...rest, hitCards };
+}
+
+function archiveGroupKey(event: OpeningEvent): string | null {
+  // 스타트 덱은 개봉 단위 표시(특수 덱 수)에 쓰이므로 합치지 않는다.
+  if (isStarterSet(event.setCode)) return null;
+  return `${event.setCode}|${event.unit}|${event.source}`;
+}
+
+function mergeRarityCounts(target: Record<string, number>, source: Record<string, number>): void {
+  for (const [rarity, count] of Object.entries(source ?? {})) {
+    target[rarity] = (target[rarity] ?? 0) + (Number(count) || 0);
+  }
+}
+
+/**
+ * 최근 keepRecent건은 그대로 두고, 그보다 오래된 개봉 기록을 세트·단위·출처별 누적 기록 1건으로 합친다.
+ * 박스/팩/카드 수, 금액, 레어도 수, 힛카드(장수 포함)는 모두 보존되므로 운 기록과 서버 보관 합계가 바뀌지 않는다.
+ */
+export function archiveOldOpeningEvents(
+  events: OpeningEvent[],
+  keepRecent = RECENT_OPENING_EVENT_LIMIT,
+): OpeningEvent[] {
+  const individual = events.filter((event) => !event.archived);
+  const needsArchive = individual.length > keepRecent;
+  if (!needsArchive) return events;
+
+  const recentIds = new Set(individual.slice(-keepRecent).map((event) => event.id));
+  const archives = new Map<string, OpeningEvent>();
+  const kept: OpeningEvent[] = [];
+
+  for (const event of events) {
+    const key = archiveGroupKey(event);
+    if (recentIds.has(event.id) || key === null) {
+      kept.push(event);
+      continue;
+    }
+
+    const existing = archives.get(key);
+    if (!existing) {
+      archives.set(key, {
+        ...event,
+        id: event.archived ? event.id : `archive-${event.id}`,
+        archived: true,
+        rarityCounts: { ...event.rarityCounts },
+        hitCards: event.hitCards ? [...event.hitCards] : undefined,
+      });
+      continue;
+    }
+
+    existing.createdAt = event.createdAt > existing.createdAt ? event.createdAt : existing.createdAt;
+    existing.boxCount += event.boxCount;
+    existing.packCount += event.packCount;
+    existing.cardCount += event.cardCount;
+    existing.krw += event.krw;
+    mergeRarityCounts(existing.rarityCounts, event.rarityCounts);
+    if (event.hitCards) existing.hitCards = [...(existing.hitCards ?? []), ...event.hitCards];
+  }
+
+  return [...archives.values(), ...kept];
 }
 
 function compactOpeningSessionForStorage(
   session: OpeningSession,
   keepRecentCards = true,
+  keepRecentEvents = RECENT_OPENING_EVENT_LIMIT,
 ): OpeningSession {
   return {
     ...session,
     cards: keepRecentCards
       ? getRecentOpeningDetailCards(session).map(compactCardForOpeningHistory)
       : [],
-    openingEvents: session.openingEvents.map(compactOpeningEventForStorage),
+    openingEvents: archiveOldOpeningEvents(
+      session.openingEvents.map(expandStoredOpeningEvent),
+      keepRecentEvents,
+    ).map(compactOpeningEventForStorage),
   };
 }
 
 function shouldCompactOpeningSession(session: OpeningSession): boolean {
   return session.cards.length > recentOpeningDetailCardCount(session)
-    || (session.cards.length > 0
-      && openingSessionStorageBytes(session) > MAX_OPENING_SESSION_STORAGE_BYTES);
+    || session.openingEvents.filter((event) => !event.archived).length > RECENT_OPENING_EVENT_LIMIT
+    || openingSessionStorageBytes(session) > MAX_OPENING_SESSION_STORAGE_BYTES;
 }
 
 function openingStorageKey(ownerId: string | null = activeOpeningOwnerId): string {
@@ -169,9 +313,13 @@ export function saveOpeningSession(
 
   try {
     const storageKey = openingStorageKey(ownerId);
-    const sessionToStore = shouldCompactOpeningSession(session)
+    let sessionToStore: OpeningSession = shouldCompactOpeningSession(session)
       ? compactOpeningSessionForStorage(session)
-      : session;
+      : { ...session, openingEvents: session.openingEvents.map(compactOpeningEventForStorage) };
+    // 합친 뒤에도 크면 개별 기록 수를 더 줄여 다른 기록(힛카드 도감)이 저장될 공간을 남긴다.
+    if (openingSessionStorageBytes(sessionToStore) > MAX_OPENING_SESSION_STORAGE_BYTES) {
+      sessionToStore = compactOpeningSessionForStorage(session, true, QUOTA_RECENT_OPENING_EVENT_LIMIT);
+    }
 
     if (sessionToStore.cards.length === 0 && sessionToStore.openingEvents.length === 0) {
       window.localStorage.removeItem(storageKey);
@@ -183,7 +331,11 @@ export function saveOpeningSession(
   } catch {
     try {
       const storageKey = openingStorageKey(ownerId);
-      const compactSession = compactOpeningSessionForStorage(session, false);
+      const compactSession = compactOpeningSessionForStorage(
+        session,
+        false,
+        QUOTA_RECENT_OPENING_EVENT_LIMIT,
+      );
       if (compactSession.cards.length === 0 && compactSession.openingEvents.length === 0) {
         window.localStorage.removeItem(storageKey);
       } else {
@@ -202,13 +354,20 @@ export function compactOpeningSessionStorageForQuota(
 ): boolean {
   if (typeof window === 'undefined') return false;
 
+  // 상세 카드가 이미 비어 있어도 오래된 개봉 기록을 합쳐 공간을 확보한다.
+  // (예전에는 상세 카드가 없으면 아무것도 하지 않아, 누적 기록이 많으면 힛카드 도감 저장이 실패했다.)
+  let stored: string | null = null;
+  try {
+    stored = window.localStorage.getItem(openingStorageKey(ownerId));
+  } catch {
+    return false;
+  }
+  if (!stored) return false;
+
   const current = loadOpeningSession(ownerId);
-  if (current.cards.length === 0) return false;
-  return saveOpeningSession(
-    compactOpeningSessionForStorage(current, false),
-    ownerId,
-    { notify: false },
-  );
+  const compacted = compactOpeningSessionForStorage(current, false, QUOTA_RECENT_OPENING_EVENT_LIMIT);
+  if (JSON.stringify(compacted).length >= stored.length) return false;
+  return saveOpeningSession(compacted, ownerId, { notify: false });
 }
 
 export function getGuestOpeningSession(): OpeningSession {
@@ -355,7 +514,9 @@ export function normalizeOpeningSession(value: unknown): OpeningSession {
     packs: Number(record.packs) || 0,
     cost: Number(record.cost) || 0,
     cards: Array.isArray(record.cards) ? record.cards : [],
-    openingEvents: Array.isArray(record.openingEvents) ? record.openingEvents : [],
+    openingEvents: Array.isArray(record.openingEvents)
+      ? record.openingEvents.map(expandStoredOpeningEvent)
+      : [],
   };
 }
 
