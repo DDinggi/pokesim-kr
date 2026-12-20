@@ -718,6 +718,33 @@ const xy8Rate = (sr: number, ur: number, boxes: number, rrMean: number): Standar
 const XY8_BLUE_SHOCK = xy8Rate(8, 4, 30, 47 / 11);
 const XY8_RED_FLASH = xy8Rate(12, 4, 32, 90 / 21);
 
+// XY9-XY11: one JP opener (perappu-johokyoku.blog.jp 968478/968576/968671) reported
+// six own boxes, all with RR+SR exactly4 (SR present in3/6, replacing one RR),
+// and stated "RR or higher fixed at4 per box; SR+ about one per two boxes".
+// High rate0.5 is that opener's statement, matching3/6 observed. No UR seen;
+// SR:UR label weights borrow the pooled JP XY8 count20:8. KR30 / JP20 packs:
+// box counts are borrowed without scaling. Not a KR manufacturing guarantee.
+const lateXyBreakRate = (srPokemon: number, srTrainer: number): StandardSvSetRate => {
+  const srTotal = srPokemon + srTrainer;
+  return {
+    extraHighRate: 0, extraHighWeights: {}, arCount: 0, boxSize: 30,
+    fillerWeights: SM_FILLER_WEIGHTS,
+    mandatoryHighRate: 0.5,
+    mandatoryHighWeights: normalizeHighWeights({
+      SR_POKEMON: 20 * srPokemon / srTotal,
+      ...(srTrainer ? { SR_TRAINER: 20 * srTrainer / srTotal } : {}),
+      UR: 8,
+    }),
+    rrBaseCount: 3, rrExtraRate: 0.5,
+    rrPlusHighTotal: 4,
+    holoPackCount: 15,
+  };
+};
+const XY9_RAGE_BROKEN_HEAVENS = lateXyBreakRate(8, 0);
+const XY10_AWAKENING_PSYCHIC_KING = lateXyBreakRate(8, 1);
+const XY11_EXPLOSIVE_FIGHTER = lateXyBreakRate(3, 1);
+const XY11_CRUEL_TRAITOR = lateXyBreakRate(3, 1);
+
 // Conditional category shapes from the16 individually listed milhouse XY8 boxes:
 // RR4: (normal,mega,BREAK)=(2,1,1)x10,(1,2,1)x1,(1,1,2)x1;
 // RR5: (2,1,2)x4. RR3 category(1,1,1) is a minimal-shape approximation:
@@ -732,6 +759,7 @@ export function getXy8RrCategoryMeans(rate: StandardSvSetRate) {
 }
 
 export function getStandardRrMean(rate: StandardSvSetRate): number {
+  if (rate.rrPlusHighTotal !== undefined) return rate.rrPlusHighTotal - getStandardHighMean(rate);
   return rate.rrCountDistribution
     ? rate.rrCountDistribution.reduce((sum, probability, count) => sum + probability * count, 0)
     : rate.rrBaseCount + rate.rrExtraRate;
@@ -1180,6 +1208,8 @@ export const STANDARD_SV_SET_RATES: Record<string, StandardSvSetRate> = {
   's9-star-birth': SWSH_STAR_BIRTH,
   's8-fusion-arts': SWSH_FUSION_ARTS,
   's7r-sky-stream': SWSH_SKY_STREAM,
+  // Same-day sister set with the same 12 SR / 7 HR / 4 UR / 3 SA structure.
+  's7d-skyscraping-perfect': SWSH_SKY_STREAM,
   's6a-eevee-heroes': SWSH_EEVEE_HEROES,
   's6h-silver-lance': SWSH_SILVER_LANCE,
   's6k-jet-black-spirit': SWSH_SILVER_LANCE,
@@ -1203,6 +1233,10 @@ export const STANDARD_SV_SET_RATES: Record<string, StandardSvSetRate> = {
   'xy7-bandit-ring': XY7_BANDIT_RING,
   'xy8-blue-shock': XY8_BLUE_SHOCK,
   'xy8-red-flash': XY8_RED_FLASH,
+  'xy9-rage-broken-heavens': XY9_RAGE_BROKEN_HEAVENS,
+  'xy10-awakening-psychic-king': XY10_AWAKENING_PSYCHIC_KING,
+  'xy11-explosive-fighter': XY11_EXPLOSIVE_FIGHTER,
+  'xy11-cruel-traitor': XY11_CRUEL_TRAITOR,
   'cp3-pokekyun-collection': POKEKYUN_STANDARD,
   'sm5s-ultra-sun': SM5_ULTRA_SUN_MOON,
   'sm3plus-shining-legends': SM3PLUS_SHINING_LEGENDS,
@@ -1283,6 +1317,7 @@ export const ALT_SR_NUMBER_RANGES: Record<string, Array<[number, number]>> = {
   's9-star-birth': [[103, 103], [105, 105], [109, 109], [112, 112]],
   's8-fusion-arts': [[106, 106], [109, 109], [111, 111]],
   's7r-sky-stream': [[72, 72], [74, 74], [76, 76]],
+  's7d-skyscraping-perfect': [[70, 70], [74, 74], [76, 76]],
   's6a-eevee-heroes': [[71, 71], [73, 73], [75, 75], [77, 77], [79, 79], [81, 81], [83, 83], [85, 85]],
   's6k-jet-black-spirit': [[74, 74], [76, 76], [79, 79]],
   's6h-silver-lance': [[73, 73], [75, 75], [79, 79]],

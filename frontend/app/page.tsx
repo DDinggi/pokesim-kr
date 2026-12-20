@@ -107,6 +107,11 @@ import m4NinjaSpinner from '../public/sets/m4-ninja-spinner.json';
 import m5AbyssEye from '../public/sets/m5-abyss-eye.json';
 import m6StormEmerald from '../public/sets/m6-storm-emerald.json';
 import m7WaveSeeker from '../public/sets/m7-wave-seeker.json';
+import s7dSkyscrapingPerfect from '../public/sets/s7d-skyscraping-perfect.json';
+import xy9RageBrokenHeavens from '../public/sets/xy9-rage-broken-heavens.json';
+import xy10AwakeningPsychicKing from '../public/sets/xy10-awakening-psychic-king.json';
+import xy11ExplosiveFighter from '../public/sets/xy11-explosive-fighter.json';
+import xy11CruelTraitor from '../public/sets/xy11-cruel-traitor.json';
 import m6a30thCelebration from '../public/sets/m6a-30th-celebration.json';
 import mNihilZero from '../public/sets/m-nihil-zero.json';
 import mDreamEx from '../public/sets/m-dream-ex.json';
@@ -149,7 +154,7 @@ const sets: SetMeta[] = [
   s11aIncandescentArcana, s11LostAbyss, s10bPokemonGo,
   s10aDarkPhantasma, s10dTimeGazer, s10pSpaceJuggler,
   s9aBattleRegion, s9StarBirth, s8bVmaxClimax, s8a25thAnniversary,
-  s8FusionArts, s7rSkyStream, s6aEeveeHeroes, s6hSilverLance,
+  s8FusionArts, s7dSkyscrapingPerfect, s7rSkyStream, s6aEeveeHeroes, s6hSilverLance,
   s6kJetBlackSpirit, s5aMatchlessFighters,
   s5iSingleStrikeMaster, s5rRapidStrikeMaster,
   s4aShinyStarV, s4AmazingVoltTackle,
@@ -169,7 +174,11 @@ const sets: SetMeta[] = [
   sm9TagBolt, sm8aDarkOrder, sm9bFullMetalWall, sm9aNightUnison, sm10bSkyLegend, sm10aGgEnd,
   sm10DoubleBlaze, smp2DetectivePikachu, sm8bGxUltraShiny,
   // XY 시리즈
+  xy11ExplosiveFighter,
+  xy11CruelTraitor,
   cp3PokekyunCollection,
+  xy10AwakeningPsychicKing,
+  xy9RageBrokenHeavens,
   xy8RedFlash,
   xy8BlueShock,
   xy7BanditRing,

@@ -1,13 +1,14 @@
 const LATEST_SIM_SET_CODES = [
-  'm7-wave-seeker',
+  's7d-skyscraping-perfect',
+  'xy11-explosive-fighter',
+  'xy11-cruel-traitor',
+  'xy10-awakening-psychic-king',
+  'xy9-rage-broken-heavens',
 ] as const;
 
-// 직전 업데이트(2026-11-08): 최근 두 차례 업데이트만 NEW 탭에 모은다.
+// 직전 업데이트(2026-12-11): 최근 두 차례 업데이트만 NEW 탭에 모은다.
 const PREVIOUS_SIM_SET_CODES = [
-  'cp3-pokekyun-collection',
-  'xy8-red-flash',
-  'xy8-blue-shock',
-  'xy7-bandit-ring',
+  'm7-wave-seeker',
 ] as const;
 
 export const NEW_SIM_SET_CODES = [
@@ -15,9 +16,9 @@ export const NEW_SIM_SET_CODES = [
   ...PREVIOUS_SIM_SET_CODES,
 ] as const;
 
-export const LATEST_SET_UPDATE_LABEL = 'NEW · 12/11';
-export const LATEST_SET_UPDATE_TITLE = '신규 세트 1종 추가';
-export const LATEST_SET_UPDATE_SETS = '파동시커';
+export const LATEST_SET_UPDATE_LABEL = 'NEW · 12/21';
+export const LATEST_SET_UPDATE_TITLE = '신규 세트 5종 추가';
+export const LATEST_SET_UPDATE_SETS = '마천퍼펙트 · 타오르는 투사 · 냉혹한 반역자 · 초능력의 제왕 · 천공의 분노';
 
 const NEW_SIM_SET_CODE_SET = new Set<string>(NEW_SIM_SET_CODES);
 const LATEST_SIM_SET_CODE_SET = new Set<string>(LATEST_SIM_SET_CODES);

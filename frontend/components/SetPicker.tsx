@@ -17,6 +17,11 @@ import { fetchSetPopularity, type SetPopularity } from '../lib/statsTracker';
 import { SetSeriesTabs } from './SetSeriesTabs';
 
 const SET_THEMES: Record<string, { gradient: string; accent: string }> = {
+  's7d-skyscraping-perfect': { gradient: 'from-slate-500 via-zinc-800 to-slate-950', accent: 'text-slate-100' },
+  'xy11-explosive-fighter': { gradient: 'from-orange-600 via-red-900 to-slate-950', accent: 'text-orange-200' },
+  'xy11-cruel-traitor': { gradient: 'from-fuchsia-700 via-purple-950 to-slate-950', accent: 'text-fuchsia-200' },
+  'xy10-awakening-psychic-king': { gradient: 'from-indigo-600 via-violet-900 to-slate-950', accent: 'text-indigo-200' },
+  'xy9-rage-broken-heavens': { gradient: 'from-red-600 via-blue-900 to-slate-950', accent: 'text-red-200' },
   'cp3-pokekyun-collection': { gradient: 'from-rose-600 via-fuchsia-900 to-slate-950', accent: 'text-pink-100' },
   'xy7-bandit-ring': { gradient: 'from-violet-700 via-purple-950 to-slate-950', accent: 'text-purple-200' },
   'xy8-blue-shock': { gradient: 'from-sky-700 via-blue-900 to-slate-950', accent: 'text-sky-200' },

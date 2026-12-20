@@ -4,14 +4,12 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import simulatorDefault from '../frontend/lib/simulator.ts';
 import rarityDefault from '../frontend/lib/rarity.ts';
-import newSetsDefault from '../frontend/lib/newSets.ts';
 import modelDefault from '../frontend/lib/simulation/model.ts';
 import luckDefault from '../frontend/lib/luck.ts';
 import type { SetMeta } from '../frontend/lib/types.ts';
 
 const { simulateBox, simulatePack } = simulatorDefault as unknown as typeof import('../frontend/lib/simulator.ts');
 const { premiumSparkleVariant, premiumPriceSparkleVariant } = rarityDefault as unknown as typeof import('../frontend/lib/rarity.ts');
-const { NEW_SIM_SET_CODES } = newSetsDefault as unknown as typeof import('../frontend/lib/newSets.ts');
 const { getStandardSvSetRate, getStandardHighMean, getStandardRrMean } = modelDefault as unknown as typeof import('../frontend/lib/simulation/model.ts');
 const { summarizeLuckEvent } = luckDefault as unknown as typeof import('../frontend/lib/luck.ts');
 const root = resolve(import.meta.dirname, '..');
@@ -33,7 +31,7 @@ for (const [index, code] of codes.entries()) {
   }
   assert.equal(set.cards.length, index === 0 ? 97 : 65);
   assert.equal(new Set(set.cards.map(c => c.card_num)).size, set.cards.length);
-  assert.ok(NEW_SIM_SET_CODES.includes(code as never));
+  // NEW 탭은 최근 두 차례 업데이트만 노출한다(2026-12-21 이후 이 세트는 일반 목록).
   const seenBox = new Set<string>(), seenPack = new Set<string>();
   assert.equal(set.box_size, 30); assert.equal(set.pack_size, 5);
   const rate = getStandardSvSetRate(code)!;

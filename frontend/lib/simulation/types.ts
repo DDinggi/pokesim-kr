@@ -32,6 +32,9 @@ export interface StandardSvSetRate {
    * Old-era moment fits, not manufacturing guarantees. */
   highCountDistribution?: readonly number[];
   rrCountDistribution?: readonly number[];
+  /** Fixed RR + SR/UR total per box: each high card replaces one RR slot.
+   * Overrides rrCountDistribution / rrBaseCount (late XY BREAK opener reports). */
+  rrPlusHighTotal?: number;
   /** Defaults to one guaranteed high slot; older enhanced sets can omit it. */
   mandatoryHighRate?: number;
   hCount?: number;
