@@ -1,4 +1,5 @@
 import type { StandardHighKey, StandardSvSetRate } from './types';
+import type { StartDeckMeta } from '../types';
 
 // Japanese public opening summary: A 1–2/box. Midpoint approximation, not measured 50%.
 // https://shark-tcg.com/s4a-box-kaihu/ (edition unspecified; Korean rates unpublished)
@@ -1399,10 +1400,11 @@ export const MEGA_DREAM_GOD_PACK_RATE = 14 / 1_000;
 
 
 /**
- * 스타트 덱 100 (배틀 컬렉션). 코드가 'm'으로 시작하지만 MEGA 확장팩 봉입률 모델이
- * 아니라 "101개 덱 중 1개 무작위" 제품이라 별도 starter 경로로 처리한다.
+ * 스타트 덱 100 (MEGA 배틀 컬렉션, 소드&실드). 봉입률 모델이 아니라 "100여 개 덱 중
+ * 1개 무작위" 제품이라 별도 starter 경로로 처리한다. MEGA판 코드는 'm'으로 시작하지만
+ * MEGA 확장팩 모델이 아니다.
  */
-export const STARTER_SET_CODES = new Set(['m-start-deck-100']);
+export const STARTER_SET_CODES = new Set(['m-start-deck-100', 'si-start-deck-100']);
 
 /** 특수 덱(101번, 대표 SAR 3장) 등장 확률(잠정 추정치 -- 실데이터 확보 시 갱신). */
 export const STARTER_SPECIAL_DECK_RATE = 0.01;
@@ -1430,6 +1432,54 @@ export const STARTER_SAR_RATE = STARTER_STANDARD_SAR_RATE + STARTER_SPECIAL_DECK
 
 export function isStarterSet(setCode?: string): boolean {
   return Boolean(setCode && STARTER_SET_CODES.has(setCode));
+}
+
+/** MEGA 스타트 덱(UR을 MUR로 취급). 소드&실드판 UR은 일반 UR이다. */
+export function isMegaStarterSet(setCode?: string): boolean {
+  return isStarterSet(setCode) && Boolean(setCode?.startsWith('m-'));
+}
+
+export interface StarterRates {
+  /** 일반 덱 대표 AR 기대 장수(뽑기 1회당). */
+  ar: number;
+  sr: number;
+  /** 일반 덱 대표 SAR(특수 덱 제외). */
+  standardSar: number;
+  /** UR/MUR 기대 장수(일반·특수·골드 덱 합). */
+  top: number;
+}
+
+const MEGA_STARTER_RATES: StarterRates = {
+  ar: STARTER_AR_RATE,
+  sr: STARTER_SR_RATE,
+  standardSar: STARTER_STANDARD_SAR_RATE,
+  top: STARTER_UR_RATE,
+};
+
+/**
+ * 세트의 start_deck 대표카드 구성에서 운 계산용 비율을 만든다.
+ * 대표카드 정보가 없으면 MEGA판 상수(기존 값)를 쓴다.
+ */
+export function getStarterRates(
+  set?: { cards?: Array<{ card_num: string; rarity: string | null }>; start_deck?: StartDeckMeta } | null,
+): StarterRates {
+  const meta = set?.start_deck;
+  if (!meta || !set?.cards?.length || meta.rep_card_nums.length === 0) return MEGA_STARTER_RATES;
+  const rarityByNum = new Map(set.cards.map((card) => [card.card_num, card.rarity]));
+  const count = (nums: string[] | undefined, rarities: string[]) =>
+    (nums ?? []).filter((num) => rarities.includes(rarityByNum.get(num) ?? '')).length;
+  const specialRate = meta.special_deck_rate ?? 0;
+  const goldRate = (meta.gold_rep_card_nums?.length ?? 0) > 0 ? (meta.gold_deck_rate ?? 0) : 0;
+  const standardRate = 1 - specialRate - goldRate;
+  const normalShare = (rarities: string[]) => standardRate * (count(meta.rep_card_nums, rarities) / meta.rep_card_nums.length);
+  return {
+    ar: normalShare(['AR']),
+    sr: normalShare(['SR']),
+    standardSar: normalShare(['SAR']),
+    top: normalShare(['UR', 'MUR'])
+      + specialRate * count(meta.special_rep_card_nums, ['UR', 'MUR'])
+      + goldRate * count(meta.gold_rep_card_nums, ['UR', 'MUR']),
+  };
 }
 
 export function isMegaExpansionSet(setCode?: string): boolean {

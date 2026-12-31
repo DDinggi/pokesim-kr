@@ -43,6 +43,8 @@ export interface StartDeckMeta {
   rep_card_nums: string[];
   special_rep_card_nums: string[];
   gold_rep_card_nums?: string[];
+  /** 덱 뽑기 화면 하단 안내 문구(세트별 근거). */
+  disclaimer_ko?: string;
 }
 
 export interface BundleComponentMeta {

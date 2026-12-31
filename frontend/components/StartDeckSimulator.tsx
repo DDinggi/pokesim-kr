@@ -27,6 +27,8 @@ import { CARD_GLOW, RARITY_BADGE, premiumSparkleVariant, rarityLabel } from '../
 type Phase = 'idle' | 'reveal';
 type OpenLuckMode = 'box' | 'pack';
 
+const DEFAULT_STARTER_DISCLAIMER = '대표카드 구성은 ex/메가 ex 기반 추정입니다. 공식 덱 구성·봉입률은 비공개입니다.';
+
 const EMPTY_SESSION: OpeningSession = EMPTY_OPENING_SESSION;
 
 function loadStoredSession(): OpeningSession {
@@ -294,7 +296,7 @@ export function StartDeckSimulator({
             </section>
 
             <p className="mt-2 max-w-md text-center text-[11px] leading-relaxed text-gray-600">
-              ⓘ 대표카드 구성은 ex/메가 ex 기반 추정입니다. 공식 덱 구성·봉입률은 비공개입니다.
+              ⓘ {setMeta.start_deck?.disclaimer_ko ?? DEFAULT_STARTER_DISCLAIMER}
             </p>
           </div>
         )}
@@ -309,7 +311,7 @@ export function StartDeckSimulator({
             ) : result.isSpecial ? (
               <div className="text-center">
                 <p className="text-sm font-black tracking-widest text-amber-300">✨ 스페셜 덱 · No.{setMeta.start_deck?.special_deck_no ?? 101}</p>
-                <h2 className="mt-1 text-3xl font-black tracking-tight">대표 카드 3장!</h2>
+                <h2 className="mt-1 text-3xl font-black tracking-tight">대표 카드 {result.cards.length}장!</h2>
               </div>
             ) : (
               <div className="text-center">
@@ -357,8 +359,8 @@ export function StartDeckSimulator({
 
             <SessionBar session={session} onReset={resetSession} />
 
-            <p className="mt-2 text-center text-[11px] text-gray-600">
-              ⓘ 대표카드 구성은 ex/메가 ex 기반 추정입니다. 공식 덱 구성·봉입률은 비공개입니다.
+            <p className="mt-2 max-w-md text-center text-[11px] text-gray-600">
+              ⓘ {setMeta.start_deck?.disclaimer_ko ?? DEFAULT_STARTER_DISCLAIMER}
             </p>
             <p className="text-center font-mono text-[10px] text-gray-700 break-all">seed: {result.seed}</p>
           </div>

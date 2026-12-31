@@ -457,6 +457,11 @@ function validateStartDeck(setCode: string, set: SetJson, cards: CardEntry[]) {
     add("info", setCode, `start_deck representative cards repeat: ${duplicatedRepCardNums.slice(0, 8).map(([key, count]) => `${key}x${count}`).join(", ")}`);
   }
 
+  if (setCode === "si-start-deck-100") {
+    validateSwshStartDeck(setCode, meta, byCardNum);
+    return;
+  }
+
   if (setCode !== "m-start-deck-100") return;
 
   if (meta.deck_count !== 102) {
@@ -511,6 +516,33 @@ function validateStartDeck(setCode: string, set: SetJson, cards: CardEntry[]) {
   const goldNumbers = goldRepCardNums.map((cardNum) => byCardNum.get(cardNum)?.number);
   if (goldNumbers.join(",") !== START_DECK_100_GOLD_REP_NUMBERS.join(",")) {
     add("error", setCode, `Gold Deck No.001 representatives should be #${START_DECK_100_GOLD_REP_NUMBERS.join(",")}, got #${goldNumbers.join(",")}.`);
+  }
+}
+
+// 소드&실드 스타트 덱 100: 일반 100덱 대표카드는 V/VMAX/SR, 101번 시크릿 덱은 SR 2장(용식·마리의 프라이드) + UR 3장(가라르 새).
+function validateSwshStartDeck(setCode: string, meta: StartDeckMeta, byCardNum: Map<string | undefined, CardEntry>) {
+  if (meta.deck_count !== 101 || meta.special_deck_no !== 101) {
+    add("error", setCode, `expected deck_count 101 / special_deck_no 101, got ${meta.deck_count} / ${meta.special_deck_no}.`);
+  }
+  if ((meta.gold_rep_card_nums ?? []).length > 0) {
+    add("error", setCode, "SWSH Start Deck 100 has no gold deck.");
+  }
+  const reps = meta.rep_card_nums ?? [];
+  if (reps.length !== 100) add("error", setCode, `expected 100 normal deck representatives, got ${reps.length}.`);
+  reps.forEach((cardNum, index) => {
+    const rarity = byCardNum.get(cardNum)?.rarity;
+    if (!rarity || !["RR", "RRR", "SR"].includes(rarity)) {
+      add("error", setCode, `Deck No.${String(index + 1).padStart(3, "0")} representative ${cardNum} should be RR/RRR/SR, got ${rarity ?? "missing"}.`);
+    }
+  });
+  const special = (meta.special_rep_card_nums ?? []).map((cardNum) => byCardNum.get(cardNum));
+  const specialNumbers = special.map((card) => card?.number).join(",");
+  if (specialNumbers !== "418,419,420,421,422") {
+    add("error", setCode, `Deck No.101 representatives should be #418~422, got #${specialNumbers}.`);
+  }
+  const specialRarities = special.map((card) => card?.rarity).join(",");
+  if (specialRarities !== "SR,SR,UR,UR,UR") {
+    add("error", setCode, `Deck No.101 rarities should be SR,SR,UR,UR,UR, got ${specialRarities}.`);
   }
 }
 

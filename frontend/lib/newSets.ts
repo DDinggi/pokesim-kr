@@ -1,4 +1,10 @@
 const LATEST_SIM_SET_CODES = [
+  'si-start-deck-100',
+  'm7-wave-seeker',
+] as const;
+
+// 직전 업데이트(2026-12-21): 최근 두 차례 업데이트만 NEW 탭에 모은다.
+const PREVIOUS_SIM_SET_CODES = [
   's7d-skyscraping-perfect',
   'xy11-explosive-fighter',
   'xy11-cruel-traitor',
@@ -6,19 +12,15 @@ const LATEST_SIM_SET_CODES = [
   'xy9-rage-broken-heavens',
 ] as const;
 
-// 직전 업데이트(2026-12-11): 최근 두 차례 업데이트만 NEW 탭에 모은다.
-const PREVIOUS_SIM_SET_CODES = [
-  'm7-wave-seeker',
-] as const;
-
 export const NEW_SIM_SET_CODES = [
   ...LATEST_SIM_SET_CODES,
   ...PREVIOUS_SIM_SET_CODES,
 ] as const;
 
-export const LATEST_SET_UPDATE_LABEL = 'NEW · 12/21';
-export const LATEST_SET_UPDATE_TITLE = '신규 세트 5종 추가';
-export const LATEST_SET_UPDATE_SETS = '마천퍼펙트 · 타오르는 투사 · 냉혹한 반역자 · 초능력의 제왕 · 천공의 분노';
+export const LATEST_SET_UPDATE_LABEL = 'NEW · 12/31';
+export const LATEST_SET_UPDATE_TITLE = '파동시커 수정 · 스타트 덱 100 추가';
+export const LATEST_SET_UPDATE_SETS = '파동시커 한국판 카드 반영 · 소드&실드 스타트 덱 100';
+export const LATEST_SET_UPDATE_NOTE = '다들 올 한 해 고생하셨습니다. 내년에도 좋은 일 많으시고, 새해 복 많이 받으시길 바랍니다.';
 
 const NEW_SIM_SET_CODE_SET = new Set<string>(NEW_SIM_SET_CODES);
 const LATEST_SIM_SET_CODE_SET = new Set<string>(LATEST_SIM_SET_CODES);

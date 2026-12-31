@@ -72,6 +72,10 @@ const SET_THEMES: Record<string, { gradient: string; accent: string }> = {
     gradient: 'from-sky-500 via-blue-600 to-indigo-800',
     accent: 'text-sky-200',
   },
+  'si-start-deck-100': {
+    gradient: 'from-blue-600 via-indigo-700 to-slate-900',
+    accent: 'text-yellow-200',
+  },
   'm4-ninja-spinner': {
     gradient: 'from-cyan-700 via-blue-800 to-indigo-900',
     accent: 'text-cyan-300',

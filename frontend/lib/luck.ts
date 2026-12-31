@@ -56,11 +56,9 @@ import {
   isAnniversary25Set,
   isMegaExpansionSet,
   isStarterSet,
+  isMegaStarterSet,
+  getStarterRates,
   isSv11SpecialSet,
-  STARTER_AR_RATE,
-  STARTER_SR_RATE,
-  STARTER_STANDARD_SAR_RATE,
-  STARTER_UR_RATE,
   ALT_SR_NUMBER_RANGES,
 } from './simulation/model';
 import type { StandardSvSetRate } from './simulation/types';
@@ -230,7 +228,7 @@ function weightChance(weights: Record<string, number>, key: string): number {
 type LuckScoreMode = 'box' | 'pack';
 type LuckSetContext = Pick<
   SetMeta,
-  'code' | 'type' | 'cards' | 'luck_value_ref' | 'resolved_bundle_components'
+  'code' | 'type' | 'cards' | 'luck_value_ref' | 'resolved_bundle_components' | 'start_deck'
 >;
 type LuckUrContext = Pick<SetMeta, 'code'> & Partial<Pick<SetMeta, 'cards'>>;
 
@@ -722,7 +720,7 @@ function getLuckScoreWeightsForSet(
 }
 
 function getScoredCountKey(rarity: string, opening: LuckOpening): string {
-  if (rarity === 'UR' && (isMegaExpansionSet(opening.setCode) || isStarterSet(opening.setCode))) return 'MUR';
+  if (rarity === 'UR' && (isMegaExpansionSet(opening.setCode) || isMegaStarterSet(opening.setCode))) return 'MUR';
   return rarity;
 }
 
@@ -813,8 +811,9 @@ function getExpectedScoredRarityCounts(
     // 일반 100개 덱을 같은 확률로 보고 그중 AR/SR 대표카드만 기대 히트에 반영한다.
     // SAR(고가)·특수덱·골드(MUR)는 기대치에서 빼서 잭팟의 서프라이즈를 보존한다.
     // RR 대표카드는 레어도 운 점수를 올리지 않지만, 카드 가격은 가치 운에 반영된다.
-    addExpectedCount(counts, 'AR', unitCount * STARTER_AR_RATE);
-    addExpectedCount(counts, 'SR', unitCount * STARTER_SR_RATE);
+    const starterRates = getStarterRates(set);
+    addExpectedCount(counts, 'AR', unitCount * starterRates.ar);
+    addExpectedCount(counts, 'SR', unitCount * starterRates.sr);
     return counts;
   }
 
@@ -1296,16 +1295,17 @@ function bernoulliDistribution(score: number, probability: number): LuckScoreOut
   ]);
 }
 
-function getStarterScoreDistribution(mode: LuckScoreMode): LuckScoreOutcome[] {
-  // 일반 100개 덱의 RR/AR/SR/SAR 비율을 그대로 쓴다. 골드(MUR)·특수덱(SAR 3장) 잭팟은
+function getStarterScoreDistribution(mode: LuckScoreMode, set?: LuckSetContext): LuckScoreOutcome[] {
+  // 일반 덱 대표카드의 AR/SR/SAR 비율을 그대로 쓴다. 골드(MUR)·특수덱 잭팟은
   // 여기 넣지 않는다 — 넣으면 평균이 잭팟에 끌려올라가 평범한 뽑기가 항상 '평균 이하'가 된다.
   // 잭팟은 expectedScoreCounts 대비 서프라이즈로만 점수에 반영한다.
-  const zeroScoreRate = 1 - STARTER_AR_RATE - STARTER_SR_RATE - STARTER_STANDARD_SAR_RATE;
+  const rates = getStarterRates(set);
+  const zeroScoreRate = 1 - rates.ar - rates.sr - rates.standardSar;
   return normalizeDistribution([
     { score: 0, probability: zeroScoreRate },
-    { score: getScoreWeight('AR', mode), probability: STARTER_AR_RATE },
-    { score: getScoreWeight('SR', mode), probability: STARTER_SR_RATE },
-    { score: getScoreWeight('SAR', mode), probability: STARTER_STANDARD_SAR_RATE },
+    { score: getScoreWeight('AR', mode), probability: rates.ar },
+    { score: getScoreWeight('SR', mode), probability: rates.sr },
+    { score: getScoreWeight('SAR', mode), probability: rates.standardSar },
   ]);
 }
 
@@ -1323,7 +1323,7 @@ function getBoxScoreDistribution(
   }
 
   if (code && isStarterSet(code)) {
-    return getStarterScoreDistribution('box');
+    return getStarterScoreDistribution('box', set);
   }
 
   if (code && isAnniversary25Set(code)) {
@@ -1537,7 +1537,7 @@ function getPackScoreDistribution(
 
   if (code && isStarterSet(code)) {
     // 한 번 뽑기 = starter deck 1개.
-    return getStarterScoreDistribution('pack');
+    return getStarterScoreDistribution('pack', set);
   }
 
   if (code && isAnniversary25Set(code)) {
@@ -1874,7 +1874,7 @@ function remapValueCountKeys(
   counts: Record<string, number>,
   setCode?: string,
 ): Record<string, number> {
-  if (!isStarterSet(setCode) && !isMegaExpansionSet(setCode)) return counts;
+  if (!isMegaStarterSet(setCode) && !isMegaExpansionSet(setCode)) return counts;
   const remapped: Record<string, number> = {};
   for (const [key, count] of Object.entries(counts)) {
     const mapped = key === 'UR' ? 'MUR' : key;
@@ -1975,7 +1975,8 @@ const DEFAULT_STANDARD_EXTRA_HIGH_WEIGHTS = {
 };
 
 export function getLuckRatesForSet(
-  set: Pick<SetMeta, 'code' | 'type' | 'box_size' | 'resolved_bundle_components'>,
+  set: Pick<SetMeta, 'code' | 'type' | 'box_size' | 'resolved_bundle_components'>
+    & Partial<Pick<SetMeta, 'cards' | 'start_deck'>>,
 ): Pick<LuckOpening, 'boxSize' | 'topPerBox' | 'sarPerBox'> {
   const boxSize = Math.max(1, set.box_size || DEFAULT_BOX_SIZE);
 
@@ -1991,7 +1992,8 @@ export function getLuckRatesForSet(
   }
 
   if (isStarterSet(set.code)) {
-    return { boxSize, topPerBox: STARTER_UR_RATE, sarPerBox: STARTER_STANDARD_SAR_RATE };
+    const starterRates = getStarterRates(set);
+    return { boxSize, topPerBox: starterRates.top, sarPerBox: starterRates.standardSar };
   }
 
   if (set.type === 'anniversary-promo') {
