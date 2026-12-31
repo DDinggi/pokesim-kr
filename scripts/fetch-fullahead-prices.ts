@@ -29,6 +29,8 @@ interface SetJson {
   code: string;
   fullahead_shop_code?: string;
   fullahead_category_code?: string;
+  /** 미러(キラ) 판매분을 빼고 일반판 가격만 쓴다. 미러 사양을 시뮬하지 않는 스타트 덱용. */
+  fullahead_exclude_mirror?: boolean;
   cards: CardEntry[];
 }
 
@@ -121,6 +123,7 @@ async function main() {
     const shopItems = await fetchFullaheadSetItems(shopCode, set.fullahead_category_code);
     const byNumber = new Map<number | string, FullaheadItem>();
     for (const item of shopItems) {
+      if (set.fullahead_exclude_mirror && item.title.includes("キラ")) continue;
       const previous = byNumber.get(item.number);
       if (!previous || item.priceJpy > previous.priceJpy) {
         byNumber.set(item.number, item);

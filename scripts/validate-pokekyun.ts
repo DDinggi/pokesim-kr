@@ -5,14 +5,12 @@ import { resolve } from 'node:path';
 import simulatorDefault from '../frontend/lib/simulator.ts';
 import luckDefault from '../frontend/lib/luck.ts';
 import modelDefault from '../frontend/lib/simulation/model.ts';
-import newSetsDefault from '../frontend/lib/newSets.ts';
 import rarityDefault from '../frontend/lib/rarity.ts';
 import type { SetMeta } from '../frontend/lib/types.ts';
 
 const { simulateBox, simulatePack } = simulatorDefault as unknown as typeof import('../frontend/lib/simulator.ts');
 const { summarizeLuckEvent } = luckDefault as unknown as typeof import('../frontend/lib/luck.ts');
 const { POKEKYUN_BOX_RR_COUNTS, POKEKYUN_RR_PER_BOX, POKEKYUN_RR_PER_PACK } = modelDefault as unknown as typeof import('../frontend/lib/simulation/model.ts');
-const { NEW_SIM_SET_CODES, sortNewSimSetsFirst } = newSetsDefault as unknown as typeof import('../frontend/lib/newSets.ts');
 const { premiumSparkleVariant, premiumPriceSparkleVariant } = rarityDefault as unknown as typeof import('../frontend/lib/rarity.ts');
 const root = resolve(import.meta.dirname, '..'), code = 'cp3-pokekyun-collection';
 const read = (path: string) => readFileSync(resolve(root, path), 'utf8');
@@ -52,8 +50,7 @@ assert.equal(set.cards.find(c => c.number === 26)?.price_ref_krw, undefined);
 assert.ok(JSON.parse(source).cards.find((c: { number: number }) => c.number === 26)._price_reference_exclusion);
 assert.ok(JSON.parse(read('data/sets-index.json')).active_sets.includes(code));
 assert.ok(read('frontend/app/page.tsx').includes('  cp3PokekyunCollection,'));
-assert.ok(NEW_SIM_SET_CODES.includes(code));
-assert.deepEqual(sortNewSimSetsFirst([{ code: 's8a-25th-anniversary' }, { code: 'xy6-emerald-break' }, { code: 'xy7-bandit-ring' }, { code }]).map(s => s.code), ['xy7-bandit-ring', code, 's8a-25th-anniversary', 'xy6-emerald-break']);
+// NEW 탭 정렬은 최근 두 차례 업데이트 기준이며 validate-next-five-sets.ts에서 검사한다.
 assert.ok(existsSync(resolve(root, `frontend/public/boxes/thumbs/${code}.webp`)));
 const counts: Record<number, number> = { 4: 0, 5: 0, 6: 0 }, seen = new Set<string>(), seenPack = new Set<string>();
 let hasPikachu = 0, rrPackCount = 0;

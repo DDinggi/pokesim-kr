@@ -44,6 +44,7 @@
     "s10a-dark-phantasma",
     "s10d-time-gazer",
     "s10p-space-juggler",
+    "si-start-deck-100",
     "s9a-battle-region",
     "s9-star-birth",
     "s8b-vmax-climax",
@@ -108,9 +109,14 @@
     "xy8-blue-shock",
     "xy8-red-flash",
     "cp3-pokekyun-collection",
-    "m7-wave-seeker"
+    "m7-wave-seeker",
+    "s7d-skyscraping-perfect",
+    "xy9-rage-broken-heavens",
+    "xy10-awakening-psychic-king",
+    "xy11-explosive-fighter",
+    "xy11-cruel-traitor"
   ],
   "planned_sets": [],
   "_notes": "MEGA 라인업 + SV 확장팩 라인업 추가 (sv1a~sv11B). active_sets는 데이터 작성 완료 후 이동. 신상 발매 시 planned_sets에 추가 → 데이터 작성 → active_sets로 이동.",
-  "_updated_at": "2026-12-11"
+  "_updated_at": "2026-12-21"
 }

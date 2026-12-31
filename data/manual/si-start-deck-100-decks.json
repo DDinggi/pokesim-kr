@@ -1,0 +1,1606 @@
+{
+  "set": "si-start-deck-100",
+  "created": "2026-12-31",
+  "purpose": "덱 번호별 핵심 카드(V/VMAX와 SR/UR 사양). 대표카드는 build-si-start-deck-100.ts가 이 목록에서 고른다.",
+  "sources": [
+    "https://namu.wiki/w/소드&실드 스타트 덱 100/덱 리스트 (한국판 컬렉션 넘버, 2026-12-31 조회)",
+    "https://www.pokemon-card.com/ex/si/ (일본 공식 덱 소개·덱 리스트 이미지, 2026-12-31 조회)"
+  ],
+  "notes": [
+    "나무위키 덱 011은 비어 있고 028·040·065·067·070에는 MEGA판(/742) 카드가 잘못 들어가 있어, 일본 공식 덱 리스트 이미지로 V 카드를 확인하고 한국 공식 DB 번호로 옮겼다. 같은 V가 2종이면 다른 덱이 쓰지 않는 번호를 배정했다.",
+    "jp_price_jpy는 FullAhead si 일반판(미러 제외) 판매가로, 같은 등급 안에서 대표카드를 고를 때만 쓴다.",
+    "번호 415~422는 한국 공식 DB의 SR/UR 사양 카드. 일반 트레이너 번호는 일본판과 순서가 다르다(포켓몬 번호는 같음)."
+  ],
+  "decks": {
+    "1": {
+      "key_cards": [
+        {
+          "number": 315,
+          "name": "레쿠쟈 V",
+          "jp_price_jpy": 480
+        },
+        {
+          "number": 316,
+          "name": "레쿠쟈 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "2": {
+      "key_cards": [
+        {
+          "number": 80,
+          "name": "킹크랩 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 124,
+          "name": "어치르돈 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "3": {
+      "key_cards": [
+        {
+          "number": 17,
+          "name": "리피아 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 137,
+          "name": "라이코 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "4": {
+      "key_cards": [
+        {
+          "number": 124,
+          "name": "어치르돈 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "5": {
+      "key_cards": [
+        {
+          "number": 17,
+          "name": "리피아 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 18,
+          "name": "리피아 VMAX",
+          "jp_price_jpy": 780
+        }
+      ],
+      "source": "namu"
+    },
+    "6": {
+      "key_cards": [
+        {
+          "number": 255,
+          "name": "블래키 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 263,
+          "name": "마기라스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "7": {
+      "key_cards": [
+        {
+          "number": 160,
+          "name": "파치래곤 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 174,
+          "name": "그랑블루 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "8": {
+      "key_cards": [
+        {
+          "number": 14,
+          "name": "귀뚤톡크 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 137,
+          "name": "라이코 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "9": {
+      "key_cards": [
+        {
+          "number": 281,
+          "name": "더스트나 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 309,
+          "name": "아머까오 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "10": {
+      "key_cards": [
+        {
+          "number": 263,
+          "name": "마기라스 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 313,
+          "name": "자마젠타 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "11": {
+      "key_cards": [
+        {
+          "number": 258,
+          "name": "가라르 야도킹 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 259,
+          "name": "가라르 야도킹 VMAX",
+          "jp_price_jpy": 280
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "12": {
+      "key_cards": [
+        {
+          "number": 51,
+          "name": "부스터 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 87,
+          "name": "샤미드 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 130,
+          "name": "쥬피썬더 V",
+          "jp_price_jpy": 280
+        }
+      ],
+      "source": "namu"
+    },
+    "13": {
+      "key_cards": [
+        {
+          "number": 42,
+          "name": "단지래플 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 63,
+          "name": "바오키 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "14": {
+      "key_cards": [
+        {
+          "number": 160,
+          "name": "파치래곤 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 161,
+          "name": "파치래곤 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "15": {
+      "key_cards": [
+        {
+          "number": 28,
+          "name": "대로트 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 247,
+          "name": "일격 우라오스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "16": {
+      "key_cards": [
+        {
+          "number": 56,
+          "name": "앤테이 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 234,
+          "name": "루가루암 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "17": {
+      "key_cards": [
+        {
+          "number": 100,
+          "name": "엠페르트 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 253,
+          "name": "팬텀 V",
+          "jp_price_jpy": 1280
+        },
+        {
+          "number": 418,
+          "name": "용식",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "18": {
+      "key_cards": [
+        {
+          "number": 130,
+          "name": "쥬피썬더 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 360,
+          "name": "요씽리스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "19": {
+      "key_cards": [
+        {
+          "number": 263,
+          "name": "마기라스 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 301,
+          "name": "메타그로스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "20": {
+      "key_cards": [
+        {
+          "number": 163,
+          "name": "가라르 날쌩마 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 191,
+          "name": "님피아 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "21": {
+      "key_cards": [
+        {
+          "number": 1,
+          "name": "이상해꽃 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 198,
+          "name": "네크로즈마 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "22": {
+      "key_cards": [
+        {
+          "number": 41,
+          "name": "애프룡 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 112,
+          "name": "모단단게 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 349,
+          "name": "바랜드 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "23": {
+      "key_cards": [
+        {
+          "number": 309,
+          "name": "아머까오 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 310,
+          "name": "아머까오 VMAX",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "24": {
+      "key_cards": [
+        {
+          "number": 155,
+          "name": "펄스멍 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 301,
+          "name": "메타그로스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "25": {
+      "key_cards": [
+        {
+          "number": 129,
+          "name": "피카츄 V",
+          "jp_price_jpy": 1080
+        },
+        {
+          "number": 415,
+          "name": "피카츄 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "26": {
+      "key_cards": [
+        {
+          "number": 172,
+          "name": "에브이 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 173,
+          "name": "에브이 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "27": {
+      "key_cards": [
+        {
+          "number": 234,
+          "name": "루가루암 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 299,
+          "name": "보스로라 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "28": {
+      "key_cards": [
+        {
+          "number": 63,
+          "name": "바오키 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 65,
+          "name": "불카모스 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "29": {
+      "key_cards": [
+        {
+          "number": 129,
+          "name": "피카츄 V",
+          "jp_price_jpy": 1080
+        },
+        {
+          "number": 197,
+          "name": "따라큐 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "30": {
+      "key_cards": [
+        {
+          "number": 51,
+          "name": "부스터 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 225,
+          "name": "루카리오 V",
+          "jp_price_jpy": 580
+        }
+      ],
+      "source": "namu"
+    },
+    "31": {
+      "key_cards": [
+        {
+          "number": 174,
+          "name": "그랑블루 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 234,
+          "name": "루가루암 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "32": {
+      "key_cards": [
+        {
+          "number": 221,
+          "name": "요가램 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 313,
+          "name": "자마젠타 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "33": {
+      "key_cards": [
+        {
+          "number": 73,
+          "name": "에이스번 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 197,
+          "name": "따라큐 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "34": {
+      "key_cards": [
+        {
+          "number": 63,
+          "name": "바오키 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 80,
+          "name": "킹크랩 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "35": {
+      "key_cards": [
+        {
+          "number": 203,
+          "name": "흑마 버드렉스 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 204,
+          "name": "흑마 버드렉스 VMAX",
+          "jp_price_jpy": 180
+        }
+      ],
+      "source": "namu"
+    },
+    "36": {
+      "key_cards": [
+        {
+          "number": 73,
+          "name": "에이스번 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 107,
+          "name": "개굴닌자 V",
+          "jp_price_jpy": 580
+        }
+      ],
+      "source": "namu"
+    },
+    "37": {
+      "key_cards": [
+        {
+          "number": 255,
+          "name": "블래키 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 256,
+          "name": "블래키 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "38": {
+      "key_cards": [
+        {
+          "number": 28,
+          "name": "대로트 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 63,
+          "name": "바오키 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "39": {
+      "key_cards": [
+        {
+          "number": 137,
+          "name": "라이코 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 273,
+          "name": "레파르다스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "40": {
+      "key_cards": [
+        {
+          "number": 253,
+          "name": "팬텀 V",
+          "jp_price_jpy": 1280
+        },
+        {
+          "number": 281,
+          "name": "더스트나 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "41": {
+      "key_cards": [
+        {
+          "number": 248,
+          "name": "연격 우라오스 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 281,
+          "name": "더스트나 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "42": {
+      "key_cards": [
+        {
+          "number": 112,
+          "name": "모단단게 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "43": {
+      "key_cards": [
+        {
+          "number": 188,
+          "name": "골루그 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 221,
+          "name": "요가램 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "44": {
+      "key_cards": [
+        {
+          "number": 41,
+          "name": "애프룡 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 42,
+          "name": "단지래플 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "45": {
+      "key_cards": [
+        {
+          "number": 334,
+          "name": "해피너스 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 360,
+          "name": "요씽리스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "46": {
+      "key_cards": [
+        {
+          "number": 125,
+          "name": "백마 버드렉스 V",
+          "jp_price_jpy": 180
+        },
+        {
+          "number": 126,
+          "name": "백마 버드렉스 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "47": {
+      "key_cards": [
+        {
+          "number": 45,
+          "name": "자루도 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 254,
+          "name": "가라르 파이어 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "48": {
+      "key_cards": [
+        {
+          "number": 73,
+          "name": "에이스번 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 129,
+          "name": "피카츄 V",
+          "jp_price_jpy": 1080
+        }
+      ],
+      "source": "namu"
+    },
+    "49": {
+      "key_cards": [
+        {
+          "number": 234,
+          "name": "루가루암 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 235,
+          "name": "루가루암 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "50": {
+      "key_cards": [
+        {
+          "number": 124,
+          "name": "어치르돈 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 160,
+          "name": "파치래곤 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "51": {
+      "key_cards": [
+        {
+          "number": 301,
+          "name": "메타그로스 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 309,
+          "name": "아머까오 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "52": {
+      "key_cards": [
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 242,
+          "name": "사다이사 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "53": {
+      "key_cards": [
+        {
+          "number": 130,
+          "name": "쥬피썬더 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 281,
+          "name": "더스트나 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "54": {
+      "key_cards": [
+        {
+          "number": 59,
+          "name": "비크티니 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 60,
+          "name": "비크티니 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "55": {
+      "key_cards": [
+        {
+          "number": 107,
+          "name": "개굴닌자 V",
+          "jp_price_jpy": 580
+        },
+        {
+          "number": 119,
+          "name": "인텔리레온 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "56": {
+      "key_cards": [
+        {
+          "number": 92,
+          "name": "스이쿤 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "57": {
+      "key_cards": [
+        {
+          "number": 56,
+          "name": "앤테이 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 254,
+          "name": "가라르 파이어 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "58": {
+      "key_cards": [
+        {
+          "number": 172,
+          "name": "에브이 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 255,
+          "name": "블래키 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "59": {
+      "key_cards": [
+        {
+          "number": 45,
+          "name": "자루도 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 174,
+          "name": "그랑블루 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "60": {
+      "key_cards": [
+        {
+          "number": 57,
+          "name": "번치코 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 149,
+          "name": "카푸꼬꼬꼭 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "61": {
+      "key_cards": [
+        {
+          "number": 225,
+          "name": "루카리오 V",
+          "jp_price_jpy": 580
+        },
+        {
+          "number": 247,
+          "name": "일격 우라오스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "62": {
+      "key_cards": [
+        {
+          "number": 57,
+          "name": "번치코 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 253,
+          "name": "팬텀 V",
+          "jp_price_jpy": 1280
+        }
+      ],
+      "source": "namu"
+    },
+    "63": {
+      "key_cards": [
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 325,
+          "name": "두랄루돈 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 326,
+          "name": "두랄루돈 VMAX",
+          "jp_price_jpy": 180
+        }
+      ],
+      "source": "namu"
+    },
+    "64": {
+      "key_cards": [
+        {
+          "number": 51,
+          "name": "부스터 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 52,
+          "name": "부스터 VMAX",
+          "jp_price_jpy": 980
+        }
+      ],
+      "source": "namu"
+    },
+    "65": {
+      "key_cards": [
+        {
+          "number": 14,
+          "name": "귀뚤톡크 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 313,
+          "name": "자마젠타 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "66": {
+      "key_cards": [
+        {
+          "number": 42,
+          "name": "단지래플 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 416,
+          "name": "그랑블루 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "67": {
+      "key_cards": [
+        {
+          "number": 198,
+          "name": "네크로즈마 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 281,
+          "name": "더스트나 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "68": {
+      "key_cards": [
+        {
+          "number": 45,
+          "name": "자루도 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 417,
+          "name": "자마젠타 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "69": {
+      "key_cards": [
+        {
+          "number": 174,
+          "name": "그랑블루 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 321,
+          "name": "음번 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "70": {
+      "key_cards": [
+        {
+          "number": 156,
+          "name": "펄스멍 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 350,
+          "name": "바랜드 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 361,
+          "name": "요씽리스 V",
+          "jp_price_jpy": 180
+        }
+      ],
+      "source": "jp-official-decklist-image"
+    },
+    "71": {
+      "key_cards": [
+        {
+          "number": 299,
+          "name": "보스로라 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 300,
+          "name": "보스로라 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "72": {
+      "key_cards": [
+        {
+          "number": 56,
+          "name": "앤테이 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 73,
+          "name": "에이스번 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "73": {
+      "key_cards": [
+        {
+          "number": 51,
+          "name": "부스터 V",
+          "jp_price_jpy": 280
+        },
+        {
+          "number": 301,
+          "name": "메타그로스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "74": {
+      "key_cards": [
+        {
+          "number": 129,
+          "name": "피카츄 V",
+          "jp_price_jpy": 1080
+        },
+        {
+          "number": 137,
+          "name": "라이코 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "75": {
+      "key_cards": [
+        {
+          "number": 112,
+          "name": "모단단게 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 188,
+          "name": "골루그 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "76": {
+      "key_cards": [
+        {
+          "number": 155,
+          "name": "펄스멍 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 221,
+          "name": "요가램 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "77": {
+      "key_cards": [
+        {
+          "number": 149,
+          "name": "카푸꼬꼬꼭 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 150,
+          "name": "카푸꼬꼬꼭 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "78": {
+      "key_cards": [
+        {
+          "number": 14,
+          "name": "귀뚤톡크 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 80,
+          "name": "킹크랩 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "79": {
+      "key_cards": [
+        {
+          "number": 217,
+          "name": "가라르 썬더 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 258,
+          "name": "가라르 야도킹 V",
+          "jp_price_jpy": 380
+        }
+      ],
+      "source": "namu"
+    },
+    "80": {
+      "key_cards": [
+        {
+          "number": 125,
+          "name": "백마 버드렉스 V",
+          "jp_price_jpy": 180
+        },
+        {
+          "number": 203,
+          "name": "흑마 버드렉스 V",
+          "jp_price_jpy": 280
+        }
+      ],
+      "source": "namu"
+    },
+    "81": {
+      "key_cards": [
+        {
+          "number": 80,
+          "name": "킹크랩 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 81,
+          "name": "킹크랩 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "82": {
+      "key_cards": [
+        {
+          "number": 299,
+          "name": "보스로라 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 313,
+          "name": "자마젠타 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "83": {
+      "key_cards": [
+        {
+          "number": 191,
+          "name": "님피아 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 192,
+          "name": "님피아 VMAX",
+          "jp_price_jpy": 880
+        }
+      ],
+      "source": "namu"
+    },
+    "84": {
+      "key_cards": [
+        {
+          "number": 41,
+          "name": "애프룡 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 241,
+          "name": "사다이사 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "85": {
+      "key_cards": [
+        {
+          "number": 45,
+          "name": "자루도 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 65,
+          "name": "불카모스 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "86": {
+      "key_cards": [
+        {
+          "number": 124,
+          "name": "어치르돈 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "87": {
+      "key_cards": [
+        {
+          "number": 225,
+          "name": "루카리오 V",
+          "jp_price_jpy": 580
+        },
+        {
+          "number": 273,
+          "name": "레파르다스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "88": {
+      "key_cards": [
+        {
+          "number": 1,
+          "name": "이상해꽃 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 14,
+          "name": "귀뚤톡크 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "89": {
+      "key_cards": [
+        {
+          "number": 56,
+          "name": "앤테이 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 163,
+          "name": "가라르 날쌩마 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "90": {
+      "key_cards": [
+        {
+          "number": 247,
+          "name": "일격 우라오스 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 263,
+          "name": "마기라스 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "91": {
+      "key_cards": [
+        {
+          "number": 247,
+          "name": "일격 우라오스 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 248,
+          "name": "연격 우라오스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "92": {
+      "key_cards": [
+        {
+          "number": 100,
+          "name": "엠페르트 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 248,
+          "name": "연격 우라오스 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "93": {
+      "key_cards": [
+        {
+          "number": 169,
+          "name": "가라르 프리져 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 299,
+          "name": "보스로라 V",
+          "jp_price_jpy": 120
+        }
+      ],
+      "source": "namu"
+    },
+    "94": {
+      "key_cards": [
+        {
+          "number": 28,
+          "name": "대로트 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 29,
+          "name": "대로트 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "95": {
+      "key_cards": [
+        {
+          "number": 1,
+          "name": "이상해꽃 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 313,
+          "name": "자마젠타 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "96": {
+      "key_cards": [
+        {
+          "number": 290,
+          "name": "모르페코 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 419,
+          "name": "마리의 프라이드",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "97": {
+      "key_cards": [
+        {
+          "number": 325,
+          "name": "두랄루돈 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 359,
+          "name": "할비롱 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "98": {
+      "key_cards": [
+        {
+          "number": 17,
+          "name": "리피아 V",
+          "jp_price_jpy": 380
+        },
+        {
+          "number": 103,
+          "name": "글레이시아 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 104,
+          "name": "글레이시아 VMAX",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "99": {
+      "key_cards": [
+        {
+          "number": 73,
+          "name": "에이스번 V",
+          "jp_price_jpy": 120
+        },
+        {
+          "number": 198,
+          "name": "네크로즈마 V",
+          "jp_price_jpy": 80
+        }
+      ],
+      "source": "namu"
+    },
+    "100": {
+      "key_cards": [
+        {
+          "number": 56,
+          "name": "앤테이 V",
+          "jp_price_jpy": 80
+        },
+        {
+          "number": 92,
+          "name": "스이쿤 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 137,
+          "name": "라이코 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    },
+    "101": {
+      "key_cards": [
+        {
+          "number": 418,
+          "name": "용식",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 419,
+          "name": "마리의 프라이드",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 420,
+          "name": "가라르 프리져 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 421,
+          "name": "가라르 썬더 V",
+          "jp_price_jpy": null
+        },
+        {
+          "number": 422,
+          "name": "가라르 파이어 V",
+          "jp_price_jpy": null
+        }
+      ],
+      "source": "namu"
+    }
+  }
+}

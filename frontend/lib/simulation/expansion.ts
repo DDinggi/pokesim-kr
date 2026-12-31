@@ -492,7 +492,9 @@ function buildStandardSvSlots(
   }
 
   const rrPool = byRarity.RR ?? byRarity.R ?? [];
-  const rrCount = rate.rrCountDistribution
+  const rrCount = rate.rrPlusHighTotal !== undefined
+    ? Math.max(0, rate.rrPlusHighTotal - highCount)
+    : rate.rrCountDistribution
     ? Number(ctx.weightedPick(Object.fromEntries(rate.rrCountDistribution.map((probability, count) => [count, probability]))))
     : rate.rrBaseCount + (rng() < rate.rrExtraRate ? 1 : 0);
   const xy8 = getXy8RrPools(byRarity, setCode);

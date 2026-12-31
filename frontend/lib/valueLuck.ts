@@ -3,6 +3,7 @@ import {
   ALT_SR_NUMBER_RANGES,
   isAnniversary25Set,
   isMegaExpansionSet,
+  isMegaStarterSet,
   isStarterSet,
 } from './simulation/model';
 
@@ -57,7 +58,7 @@ function isLowScoreUrSet(setCode?: string): boolean {
 export function getValueCountKeyForCard(card: Card, setCode?: string): string | null {
   if (!card.rarity) return null;
 
-  if (card.rarity === 'UR' && (isMegaExpansionSet(setCode) || isStarterSet(setCode))) {
+  if (card.rarity === 'UR' && (isMegaExpansionSet(setCode) || isMegaStarterSet(setCode))) {
     return 'MUR';
   }
 

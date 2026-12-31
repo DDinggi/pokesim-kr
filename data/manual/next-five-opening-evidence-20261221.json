@@ -1,0 +1,32 @@
+{
+  "reviewed_at": "2026-12-21",
+  "scope": "XY9 천공의 분노 / XY10 초능력의 제왕 / XY11 타오르는 투사·냉혹한 반역자 봉입 근거",
+  "notes": [
+    "모두 일본판 20팩 박스의 직접 개봉 기록이다. 한국판 30팩 박스에 장수를 그대로 차용하며 30/20 비율로 늘리지 않는다.",
+    "단일 개봉자 6박스이므로 독립 무작위 표본으로 보지 않는다. 판본·제조 로트는 미확인이다.",
+    "Elite Fourum·PokeBeach 다박스 스레드는 2026-12-21 작업 환경에서 접속이 차단되어 집계하지 못했다. 접속 가능할 때 재검토한다.",
+    "확률 모음 사이트(wavy-llc.co.jp 등)의 수치는 출처·분모가 없고 서로 모순되어 채택하지 않았다."
+  ],
+  "author_statement": {
+    "source": "https://perappu-johokyoku.blog.jp/archives/968478.html",
+    "text_ja": "RR以上は今回は1BOX4枚固定な模様。… SR以上は2BOXに1枚といつも通りみたいです。",
+    "summary_ko": "RR 이상은 1박스 4장 고정, SR 이상은 2박스에 1장(개봉자 기술)"
+  },
+  "records": [
+    { "set_code": "xy9-rage-broken-heavens", "source": "https://perappu-johokyoku.blog.jp/archives/968478.html", "region": "JP", "box": 1, "rr": ["개굴닌자 BREAK", "M핫삼 EX", "다크라이 EX"], "rr_count": 3, "sr": ["M핫삼 EX"], "sr_count": 1, "ur_count": 0 },
+    { "set_code": "xy9-rage-broken-heavens", "source": "https://perappu-johokyoku.blog.jp/archives/968478.html", "region": "JP", "box": 2, "rr": ["개굴닌자 BREAK", "에브이 EX", "칠색조 EX"], "rr_count": 3, "sr": ["에브이 EX"], "sr_count": 1, "ur_count": 0 },
+    { "set_code": "xy10-awakening-psychic-king", "source": "https://perappu-johokyoku.blog.jp/archives/968576.html", "region": "JP", "box": 1, "rr": ["킹드라 EX", "동탁군 BREAK", "글레이시아 EX", "M파비코리 EX"], "rr_count": 4, "sr": [], "sr_count": 0, "ur_count": 0 },
+    { "set_code": "xy10-awakening-psychic-king", "source": "https://perappu-johokyoku.blog.jp/archives/968576.html", "region": "JP", "box": 2, "rr": ["킹드라 EX", "암스타 BREAK", "후딘 EX", "M후딘 EX"], "rr_count": 4, "sr": [], "sr_count": 0, "ur_count": 0 },
+    { "set_code": "xy11-cruel-traitor", "source": "https://perappu-johokyoku.blog.jp/archives/968671.html", "region": "JP", "box": 1, "rr": ["가디안 EX", "메가자리 BREAK", "이벨타르 BREAK"], "rr_count": 3, "sr": ["M가디안 EX"], "sr_count": 1, "ur_count": 0 },
+    { "set_code": "xy11-explosive-fighter", "source": "https://perappu-johokyoku.blog.jp/archives/968671.html", "region": "JP", "box": 1, "rr": ["볼케니온 EX", "M강철톤 EX", "블로스터 BREAK", "제르네아스 BREAK"], "rr_count": 4, "sr": [], "sr_count": 0, "ur_count": 0 }
+  ],
+  "totals": { "boxes": 6, "rr_plus_high_per_box": [4, 4, 4, 4, 4, 4], "high_cards": 3, "ur_cards": 0 },
+  "model": {
+    "high_rate_per_box": 0.5,
+    "rr_plus_high_total": 4,
+    "sr_ur_weights": [20, 8],
+    "sr_ur_weights_source": "인접 XY8 일본판 62박스 합계 SR20·UR8 (data/manual/new-four-jp-bulk-opening-evidence-20261109.json). 이 6박스에서는 UR 미관측.",
+    "within_rarity": "등급 내부 균등(폴백)",
+    "filler": "일반 카드 배열·R 이상 15팩은 기존 XY 근사"
+  }
+}

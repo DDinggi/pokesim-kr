@@ -38,6 +38,7 @@ import s10bPokemonGo from '../public/sets/s10b-pokemon-go.json';
 import s10aDarkPhantasma from '../public/sets/s10a-dark-phantasma.json';
 import s10dTimeGazer from '../public/sets/s10d-time-gazer.json';
 import s10pSpaceJuggler from '../public/sets/s10p-space-juggler.json';
+import siStartDeck100 from '../public/sets/si-start-deck-100.json';
 import s9aBattleRegion from '../public/sets/s9a-battle-region.json';
 import s9StarBirth from '../public/sets/s9-star-birth.json';
 import s8bVmaxClimax from '../public/sets/s8b-vmax-climax.json';
@@ -147,7 +148,7 @@ const sets: SetMeta[] = [
   sv1aTriplet, sv1vVioletEx, sv1sScarletEx,
   s12aVstarUniverse, s12ParadigmTrigger,
   s11aIncandescentArcana, s11LostAbyss, s10bPokemonGo,
-  s10aDarkPhantasma, s10dTimeGazer, s10pSpaceJuggler,
+  s10aDarkPhantasma, s10dTimeGazer, s10pSpaceJuggler, siStartDeck100,
   s9aBattleRegion, s9StarBirth, s8bVmaxClimax, s8a25thAnniversary,
   s8FusionArts, s7rSkyStream, s6aEeveeHeroes, s6hSilverLance,
   s6kJetBlackSpirit, s5aMatchlessFighters,

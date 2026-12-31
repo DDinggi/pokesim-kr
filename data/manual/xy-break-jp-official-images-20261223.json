@@ -1,0 +1,1458 @@
+{
+ "_generated_at": "2026-12-23",
+ "_source": "https://www.pokemon-card.com/card-search/details.php/card/{id}/regu/all",
+ "_note": "한국 공식 CDN의 XY9~XY11 이미지는 206×288뿐이라 일본 공식 카드 DB 렌더링(748×1044, BREAK는 가로 legend 이미지)으로 교체한다. 번호는 상세 페이지의 NNN / 총수 표기로 대응했고 한국·일본 번호는 1:1이다. 일본 DB에 없는 UR은 기존 이미지를 유지한다.",
+ "sets": {
+  "xy9-rage-broken-heavens": {
+   "1": {
+    "id": 31473,
+    "name_jp": "チコリータ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031473_P_CHIKORITA.jpg"
+   },
+   "2": {
+    "id": 31474,
+    "name_jp": "ベイリーフ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031474_P_BEIRIFU.jpg"
+   },
+   "3": {
+    "id": 31475,
+    "name_jp": "メガニウム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031475_P_MEGANIUMU.jpg"
+   },
+   "4": {
+    "id": 31476,
+    "name_jp": "タネボー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031476_P_TANEBO.jpg"
+   },
+   "5": {
+    "id": 31477,
+    "name_jp": "コロボーシ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031477_P_KOROBOSHI.jpg"
+   },
+   "6": {
+    "id": 31478,
+    "name_jp": "コロトック",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031478_P_KOROTOKKU.jpg"
+   },
+   "7": {
+    "id": 31479,
+    "name_jp": "チュリネ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031479_P_CHURINE.jpg"
+   },
+   "8": {
+    "id": 31480,
+    "name_jp": "ドレディア",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031480_P_DOREDEIA.jpg"
+   },
+   "9": {
+    "id": 31481,
+    "name_jp": "アイアント",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031481_P_AIANTO.jpg"
+   },
+   "10": {
+    "id": 31482,
+    "name_jp": "ドンメル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031482_P_DONMERU.jpg"
+   },
+   "11": {
+    "id": 31483,
+    "name_jp": "バクーダ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031483_P_BAKUDA.jpg"
+   },
+   "12": {
+    "id": 31484,
+    "name_jp": "クイタラン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031484_P_KUITARAN.jpg"
+   },
+   "13": {
+    "id": 31485,
+    "name_jp": "ヤドン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031485_P_YADON.jpg"
+   },
+   "14": {
+    "id": 31486,
+    "name_jp": "ヤドラン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031486_P_YADORAN.jpg"
+   },
+   "15": {
+    "id": 31487,
+    "name_jp": "ヤドキング",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031487_P_YADOKINGU.jpg"
+   },
+   "16": {
+    "id": 31488,
+    "name_jp": "シェルダー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031488_P_SHIERUDA.jpg"
+   },
+   "17": {
+    "id": 31489,
+    "name_jp": "パルシェン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031489_P_PARUSHIEN.jpg"
+   },
+   "18": {
+    "id": 31490,
+    "name_jp": "ギャラドスEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031490_P_GYARADOSUEX.jpg"
+   },
+   "19": {
+    "id": 31491,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031491_P_MGYARADOSUEX.jpg"
+   },
+   "20": {
+    "id": 31492,
+    "name_jp": "スイクン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031492_P_SUIKUN.jpg"
+   },
+   "21": {
+    "id": 31493,
+    "name_jp": "マナフィEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031493_P_MANAFIEX.jpg"
+   },
+   "22": {
+    "id": 31494,
+    "name_jp": "オタマロ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031494_P_OTAMARO.jpg"
+   },
+   "23": {
+    "id": 31495,
+    "name_jp": "ガマガル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031495_P_GAMAGARU.jpg"
+   },
+   "24": {
+    "id": 31496,
+    "name_jp": "ガマゲロゲ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031496_P_GAMAGEROGE.jpg"
+   },
+   "25": {
+    "id": 31497,
+    "name_jp": "コアルヒー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031497_P_KOARUHI.jpg"
+   },
+   "26": {
+    "id": 31498,
+    "name_jp": "スワンナ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031498_P_SUWANNA.jpg"
+   },
+   "27": {
+    "id": 31499,
+    "name_jp": "ケロマツ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031499_P_KEROMATSU.jpg"
+   },
+   "28": {
+    "id": 31500,
+    "name_jp": "ゲコガシラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031500_P_GEKOGASHIRA.jpg"
+   },
+   "29": {
+    "id": 31501,
+    "name_jp": "ゲッコウガ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031501_P_GEKKOUGA.jpg"
+   },
+   "30": {
+    "id": 31502,
+    "name_jp": "ゲッコウガBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY9-B/031502_P_GEKKOUGABREAK.jpg"
+   },
+   "31": {
+    "id": 31503,
+    "name_jp": "シママ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031503_P_SHIMAMA.jpg"
+   },
+   "32": {
+    "id": 31504,
+    "name_jp": "ゼブライカ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031504_P_ZEBURAIKA.jpg"
+   },
+   "33": {
+    "id": 31505,
+    "name_jp": "スリープ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031505_P_SURIPU.jpg"
+   },
+   "34": {
+    "id": 31506,
+    "name_jp": "スリーパー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031506_P_SURIPA.jpg"
+   },
+   "35": {
+    "id": 31507,
+    "name_jp": "エーフィEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031507_P_EFIEX.jpg"
+   },
+   "36": {
+    "id": 31508,
+    "name_jp": "スコルピ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031508_P_SUKORUPI.jpg"
+   },
+   "37": {
+    "id": 31509,
+    "name_jp": "ドラピオン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031509_P_DORAPION.jpg"
+   },
+   "38": {
+    "id": 31510,
+    "name_jp": "シンボラー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031510_P_SHINBORA.jpg"
+   },
+   "39": {
+    "id": 31511,
+    "name_jp": "ヤブクロン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031511_P_YABUKURON.jpg"
+   },
+   "40": {
+    "id": 31512,
+    "name_jp": "ダストダス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031512_P_DASUTODASU.jpg"
+   },
+   "41": {
+    "id": 31513,
+    "name_jp": "ヒトツキ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031513_P_HITOTSUKI.jpg"
+   },
+   "42": {
+    "id": 31514,
+    "name_jp": "ニダンギル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031514_P_NIDANGIRU.jpg"
+   },
+   "43": {
+    "id": 31515,
+    "name_jp": "ギルガルド",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031515_P_GIRUGARUDO.jpg"
+   },
+   "44": {
+    "id": 31516,
+    "name_jp": "クズモー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031516_P_KUZUMO.jpg"
+   },
+   "45": {
+    "id": 31517,
+    "name_jp": "ボクレー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031517_P_BOKURE.jpg"
+   },
+   "46": {
+    "id": 31518,
+    "name_jp": "オーロット",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031518_P_OROTTO.jpg"
+   },
+   "47": {
+    "id": 31519,
+    "name_jp": "オーロットBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY9-B/031519_P_OROTTOBREAK.jpg"
+   },
+   "48": {
+    "id": 31520,
+    "name_jp": "ウソッキー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031520_P_USOKKI.jpg"
+   },
+   "49": {
+    "id": 31521,
+    "name_jp": "フカマル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031521_P_FUKAMARU.jpg"
+   },
+   "50": {
+    "id": 31522,
+    "name_jp": "ガバイト",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031522_P_GABAITO.jpg"
+   },
+   "51": {
+    "id": 31523,
+    "name_jp": "ガブリアス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031523_P_GABURIASU.jpg"
+   },
+   "52": {
+    "id": 31524,
+    "name_jp": "ヤンチャム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031524_P_YANCHAMU.jpg"
+   },
+   "53": {
+    "id": 31525,
+    "name_jp": "コノハナ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031525_P_KONOHANA.jpg"
+   },
+   "54": {
+    "id": 31526,
+    "name_jp": "ダーテング",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031526_P_DATENGU.jpg"
+   },
+   "55": {
+    "id": 31527,
+    "name_jp": "ダークライEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031527_P_DAKURAIEX.jpg"
+   },
+   "56": {
+    "id": 31528,
+    "name_jp": "ゴロンダ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031528_P_GORONDA.jpg"
+   },
+   "57": {
+    "id": 31529,
+    "name_jp": "ハッサムEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031529_P_HASSAMUEX.jpg"
+   },
+   "58": {
+    "id": 31530,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031530_P_MHASSAMUEX.jpg"
+   },
+   "59": {
+    "id": 31531,
+    "name_jp": "テッシード",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031531_P_TESSHIDO.jpg"
+   },
+   "60": {
+    "id": 31532,
+    "name_jp": "ナットレイ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031532_P_NATTOREI.jpg"
+   },
+   "61": {
+    "id": 31533,
+    "name_jp": "ピッピ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031533_P_PIPPI.jpg"
+   },
+   "62": {
+    "id": 31534,
+    "name_jp": "ピクシー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031534_P_PIKUSHI.jpg"
+   },
+   "63": {
+    "id": 31535,
+    "name_jp": "ドラミドロ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031535_P_DORAMIDORO.jpg"
+   },
+   "64": {
+    "id": 31536,
+    "name_jp": "コラッタ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031536_P_KORATTA.jpg"
+   },
+   "65": {
+    "id": 31537,
+    "name_jp": "ラッタ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031537_P_RATTA.jpg"
+   },
+   "66": {
+    "id": 31538,
+    "name_jp": "ラッタBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY9-B/031538_P_RATTABREAK.jpg"
+   },
+   "67": {
+    "id": 31539,
+    "name_jp": "オドシシ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031539_P_ODOSHISHI.jpg"
+   },
+   "68": {
+    "id": 31540,
+    "name_jp": "ホウオウEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031540_P_HOUOUEX.jpg"
+   },
+   "69": {
+    "id": 31541,
+    "name_jp": "ニャルマー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031541_P_NYARUMA.jpg"
+   },
+   "70": {
+    "id": 31542,
+    "name_jp": "ブニャット",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031542_P_BUNYATTO.jpg"
+   },
+   "71": {
+    "id": 31543,
+    "name_jp": "時のパズル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031543_T_TOKINOPAZURU.jpg"
+   },
+   "72": {
+    "id": 31544,
+    "name_jp": "ピーピーマックス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031544_T_PIPIMAKKUSU.jpg"
+   },
+   "73": {
+    "id": 31545,
+    "name_jp": "炸裂バルーン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031545_T_SAKURETSUBARUN.jpg"
+   },
+   "74": {
+    "id": 31546,
+    "name_jp": "闘魂のまわし",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031546_T_TOUKONNOMAWASHI.jpg"
+   },
+   "75": {
+    "id": 31547,
+    "name_jp": "ギャラドスソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031547_T_GYARADOSUSOURURINKU.jpg"
+   },
+   "76": {
+    "id": 31548,
+    "name_jp": "ハッサムソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031548_T_HASSAMUSOURURINKU.jpg"
+   },
+   "77": {
+    "id": 31549,
+    "name_jp": "こわいおねえさん",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031549_T_KOWAIONEESAN.jpg"
+   },
+   "78": {
+    "id": 31550,
+    "name_jp": "サイキッカーの心眼",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031550_T_SAIKIKKANOSHINGAN.jpg"
+   },
+   "79": {
+    "id": 31551,
+    "name_jp": "リバースバレー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031551_T_RIBASUBARE.jpg"
+   },
+   "80": {
+    "id": 31552,
+    "name_jp": "スプラッシュエネルギー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/031552_E_SUPURASSHUENERUGI.jpg"
+   },
+   "81": {
+    "id": 35833,
+    "name_jp": "ギャラドスEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035833_P_GYARADOSUEX.jpg"
+   },
+   "82": {
+    "id": 35834,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035834_P_MGYARADOSUEX.jpg"
+   },
+   "83": {
+    "id": 35835,
+    "name_jp": "マナフィEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035835_P_MANAFIEX.jpg"
+   },
+   "84": {
+    "id": 35836,
+    "name_jp": "エーフィEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035836_P_EFIEX.jpg"
+   },
+   "85": {
+    "id": 35837,
+    "name_jp": "ダークライEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035837_P_DAKURAIEX.jpg"
+   },
+   "86": {
+    "id": 35838,
+    "name_jp": "ハッサムEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035838_P_HASSAMUEX.jpg"
+   },
+   "87": {
+    "id": 35839,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035839_P_MHASSAMUEX.jpg"
+   },
+   "88": {
+    "id": 35840,
+    "name_jp": "ホウオウEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY9-B/035840_P_HOUOUEX.jpg"
+   }
+  },
+  "xy10-awakening-psychic-king": {
+   "1": {
+    "id": 31735,
+    "name_jp": "ツボツボ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031735_P_TSUBOTSUBO.jpg"
+   },
+   "2": {
+    "id": 31736,
+    "name_jp": "ミノムッチ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031736_P_MINOMUCCHI.jpg"
+   },
+   "3": {
+    "id": 31737,
+    "name_jp": "ミノマダム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031737_P_MINOMADAMU.jpg"
+   },
+   "4": {
+    "id": 31738,
+    "name_jp": "ガーメイル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031738_P_GAMEIRU.jpg"
+   },
+   "5": {
+    "id": 31739,
+    "name_jp": "ツタージャ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031739_P_TSUTAJA.jpg"
+   },
+   "6": {
+    "id": 31740,
+    "name_jp": "ジャノビー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031740_P_JANOBI.jpg"
+   },
+   "7": {
+    "id": 31741,
+    "name_jp": "ジャローダ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031741_P_JARODA.jpg"
+   },
+   "8": {
+    "id": 31742,
+    "name_jp": "ファイヤー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031742_P_FAIYA.jpg"
+   },
+   "9": {
+    "id": 31743,
+    "name_jp": "フォッコ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031743_P_FOKKO.jpg"
+   },
+   "10": {
+    "id": 31744,
+    "name_jp": "テールナー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031744_P_TERUNA.jpg"
+   },
+   "11": {
+    "id": 31745,
+    "name_jp": "マフォクシー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031745_P_MAFOKUSHI.jpg"
+   },
+   "12": {
+    "id": 31746,
+    "name_jp": "マフォクシーBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY10-B/031746_P_MAFOKUSHIBREAK.jpg"
+   },
+   "13": {
+    "id": 31747,
+    "name_jp": "パウワウ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031747_P_PAUWAU.jpg"
+   },
+   "14": {
+    "id": 31748,
+    "name_jp": "ジュゴン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031748_P_JUGON.jpg"
+   },
+   "15": {
+    "id": 31749,
+    "name_jp": "オムナイト",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031749_P_OMUNAITO.jpg"
+   },
+   "16": {
+    "id": 31750,
+    "name_jp": "オムスター",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031750_P_OMUSUTA.jpg"
+   },
+   "17": {
+    "id": 31751,
+    "name_jp": "オムスターBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY10-B/031751_P_OMUSUTABREAK.jpg"
+   },
+   "18": {
+    "id": 31752,
+    "name_jp": "グレイシアEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031752_P_GUREISHIAEX.jpg"
+   },
+   "19": {
+    "id": 31753,
+    "name_jp": "ホワイトキュレム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031753_P_HOWAITOKYUREMU.jpg"
+   },
+   "20": {
+    "id": 31754,
+    "name_jp": "カメテテ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031754_P_KAMETETE.jpg"
+   },
+   "21": {
+    "id": 31755,
+    "name_jp": "ガメノデス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031755_P_GAMENODESU.jpg"
+   },
+   "22": {
+    "id": 31756,
+    "name_jp": "ロトム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031756_P_ROTOMU.jpg"
+   },
+   "23": {
+    "id": 31757,
+    "name_jp": "フーディンEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031757_P_FUDEINEX.jpg"
+   },
+   "24": {
+    "id": 31758,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031758_P_MFUDEINEX.jpg"
+   },
+   "25": {
+    "id": 31759,
+    "name_jp": "ドガース",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031759_P_DOGASU.jpg"
+   },
+   "26": {
+    "id": 31760,
+    "name_jp": "マタドガス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031760_P_MATADOGASU.jpg"
+   },
+   "27": {
+    "id": 31761,
+    "name_jp": "ミュウ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031761_P_MYUU.jpg"
+   },
+   "28": {
+    "id": 31762,
+    "name_jp": "バネブー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031762_P_BANEBU.jpg"
+   },
+   "29": {
+    "id": 31763,
+    "name_jp": "ブーピッグ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031763_P_BUPIGGU.jpg"
+   },
+   "30": {
+    "id": 31764,
+    "name_jp": "ユニラン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031764_P_YUNIRAN.jpg"
+   },
+   "31": {
+    "id": 31765,
+    "name_jp": "ダブラン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031765_P_DABURAN.jpg"
+   },
+   "32": {
+    "id": 31766,
+    "name_jp": "ランクルス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031766_P_RANKURUSU.jpg"
+   },
+   "33": {
+    "id": 31767,
+    "name_jp": "カブト",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031767_P_KABUTO.jpg"
+   },
+   "34": {
+    "id": 31768,
+    "name_jp": "カブトプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031768_P_KABUTOPUSU.jpg"
+   },
+   "35": {
+    "id": 31769,
+    "name_jp": "ヨーギラス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031769_P_YOGIRASU.jpg"
+   },
+   "36": {
+    "id": 31770,
+    "name_jp": "サナギラス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031770_P_SANAGIRASU.jpg"
+   },
+   "37": {
+    "id": 31771,
+    "name_jp": "ミノマダム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031771_P_MINOMADAMU.jpg"
+   },
+   "38": {
+    "id": 31772,
+    "name_jp": "リオル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031772_P_RIORU.jpg"
+   },
+   "39": {
+    "id": 31773,
+    "name_jp": "メレシー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031773_P_MERESHI.jpg"
+   },
+   "40": {
+    "id": 31774,
+    "name_jp": "ジガルデ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031774_P_JIGARUDE.jpg"
+   },
+   "41": {
+    "id": 31775,
+    "name_jp": "ジガルデ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031775_P_JIGARUDE.jpg"
+   },
+   "42": {
+    "id": 31776,
+    "name_jp": "ブラッキーEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031776_P_BURAKKIEX.jpg"
+   },
+   "43": {
+    "id": 31777,
+    "name_jp": "バンギラス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031777_P_BANGIRASU.jpg"
+   },
+   "44": {
+    "id": 31778,
+    "name_jp": "バルチャイ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031778_P_BARUCHAI.jpg"
+   },
+   "45": {
+    "id": 31779,
+    "name_jp": "バルジーナ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031779_P_BARUJINA.jpg"
+   },
+   "46": {
+    "id": 31780,
+    "name_jp": "ミノマダム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031780_P_MINOMADAMU.jpg"
+   },
+   "47": {
+    "id": 31781,
+    "name_jp": "ドーミラー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031781_P_DOMIRA.jpg"
+   },
+   "48": {
+    "id": 31782,
+    "name_jp": "ドータクン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031782_P_DOTAKUN.jpg"
+   },
+   "49": {
+    "id": 31783,
+    "name_jp": "ドータクンBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY10-B/031783_P_DOTAKUNBREAK.jpg"
+   },
+   "50": {
+    "id": 31784,
+    "name_jp": "ルカリオ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031784_P_RUKARIO.jpg"
+   },
+   "51": {
+    "id": 31785,
+    "name_jp": "ゲノセクトEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031785_P_GENOSEKUTOEX.jpg"
+   },
+   "52": {
+    "id": 31786,
+    "name_jp": "プリン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031786_P_PURIN.jpg"
+   },
+   "53": {
+    "id": 31787,
+    "name_jp": "プクリン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031787_P_PUKURIN.jpg"
+   },
+   "54": {
+    "id": 31788,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031788_P_MCHIRUTARISUEX.jpg"
+   },
+   "55": {
+    "id": 31789,
+    "name_jp": "キングドラEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031789_P_KINGUDORAEX.jpg"
+   },
+   "56": {
+    "id": 31790,
+    "name_jp": "プテラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031790_P_PUTERA.jpg"
+   },
+   "57": {
+    "id": 31791,
+    "name_jp": "カビゴン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031791_P_KABIGON.jpg"
+   },
+   "58": {
+    "id": 31792,
+    "name_jp": "ルギア",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031792_P_RUGIA.jpg"
+   },
+   "59": {
+    "id": 31793,
+    "name_jp": "ルギアBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY10-B/031793_P_RUGIABREAK.jpg"
+   },
+   "60": {
+    "id": 31794,
+    "name_jp": "ゴニョニョ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031794_P_GONYONYO.jpg"
+   },
+   "61": {
+    "id": 31795,
+    "name_jp": "ドゴーム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031795_P_DOGOMU.jpg"
+   },
+   "62": {
+    "id": 31796,
+    "name_jp": "バクオング",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031796_P_BAKUONGU.jpg"
+   },
+   "63": {
+    "id": 31797,
+    "name_jp": "チルタリスEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031797_P_CHIRUTARISUEX.jpg"
+   },
+   "64": {
+    "id": 31798,
+    "name_jp": "チラーミィ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031798_P_CHIRAMII.jpg"
+   },
+   "65": {
+    "id": 31799,
+    "name_jp": "チラチーノ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031799_P_CHIRACHINO.jpg"
+   },
+   "66": {
+    "id": 31800,
+    "name_jp": "化石採掘キット",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031800_T_KASEKISAIKUTSUKITTO.jpg"
+   },
+   "67": {
+    "id": 31801,
+    "name_jp": "退化スプレー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031801_T_TAIKASUPURE.jpg"
+   },
+   "68": {
+    "id": 31802,
+    "name_jp": "メガキャッチャー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031802_T_MEGAKYACCHA.jpg"
+   },
+   "69": {
+    "id": 31803,
+    "name_jp": "かいの化石 オムナイト",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031803_T_KAINOKASEKIOMUNAITO.jpg"
+   },
+   "70": {
+    "id": 31804,
+    "name_jp": "こうらの化石 カブト",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031804_T_KOURANOKASEKIKABUTO.jpg"
+   },
+   "71": {
+    "id": 31805,
+    "name_jp": "ひみつのコハク プテラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031805_T_HIMITSUNOKOHAKUPUTERA.jpg"
+   },
+   "72": {
+    "id": 31806,
+    "name_jp": "エネルギーポーチ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031806_T_ENERUGIPOCHI.jpg"
+   },
+   "73": {
+    "id": 31807,
+    "name_jp": "ねじれたスプーン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031807_T_NEJIRETASUPUN.jpg"
+   },
+   "74": {
+    "id": 31808,
+    "name_jp": "チルタリスソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031808_T_CHIRUTARISUSOURURINKU.jpg"
+   },
+   "75": {
+    "id": 31809,
+    "name_jp": "フーディンソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031809_T_FUDEINSOURURINKU.jpg"
+   },
+   "76": {
+    "id": 31810,
+    "name_jp": "N",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031810_T_N.jpg"
+   },
+   "77": {
+    "id": 31811,
+    "name_jp": "ロケット団の工作",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031811_T_ROKETTODANNOKOUSAKU.jpg"
+   },
+   "78": {
+    "id": 31812,
+    "name_jp": "カオスタワー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/031812_T_KAOSUTAWA.jpg"
+   },
+   "79": {
+    "id": 35841,
+    "name_jp": "グレイシアEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035841_P_GUREISHIAEX.jpg"
+   },
+   "80": {
+    "id": 35842,
+    "name_jp": "フーディンEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035842_P_FUDEINEX.jpg"
+   },
+   "81": {
+    "id": 35843,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035843_P_MFUDEINEX.jpg"
+   },
+   "82": {
+    "id": 35844,
+    "name_jp": "ブラッキーEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035844_P_BURAKKIEX.jpg"
+   },
+   "83": {
+    "id": 35845,
+    "name_jp": "ゲノセクトEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035845_P_GENOSEKUTOEX.jpg"
+   },
+   "84": {
+    "id": 35846,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035846_P_MCHIRUTARISUEX.jpg"
+   },
+   "85": {
+    "id": 35847,
+    "name_jp": "キングドラEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035847_P_KINGUDORAEX.jpg"
+   },
+   "86": {
+    "id": 35848,
+    "name_jp": "チルタリスEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035848_P_CHIRUTARISUEX.jpg"
+   },
+   "87": {
+    "id": 35849,
+    "name_jp": "ロケット団の工作",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY10-B/035849_T_ROKETTODANNOKOUSAKU.jpg"
+   }
+  },
+  "xy11-explosive-fighter": {
+   "1": {
+    "id": 32013,
+    "name_jp": "タネボー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032013_P_TANEBO.jpg"
+   },
+   "2": {
+    "id": 32014,
+    "name_jp": "コノハナ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032014_P_KONOHANA.jpg"
+   },
+   "3": {
+    "id": 32015,
+    "name_jp": "ダーテング",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032015_P_DATENGU.jpg"
+   },
+   "4": {
+    "id": 32016,
+    "name_jp": "タマゲタケ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032016_P_TAMAGETAKE.jpg"
+   },
+   "5": {
+    "id": 32017,
+    "name_jp": "モロバレル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032017_P_MOROBARERU.jpg"
+   },
+   "6": {
+    "id": 32018,
+    "name_jp": "ポニータ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032018_P_PONITA.jpg"
+   },
+   "7": {
+    "id": 32019,
+    "name_jp": "ギャロップ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032019_P_GYAROPPU.jpg"
+   },
+   "8": {
+    "id": 32020,
+    "name_jp": "シシコ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032020_P_SHISHIKO.jpg"
+   },
+   "9": {
+    "id": 32021,
+    "name_jp": "カエンジシ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032021_P_KAENJISHI.jpg"
+   },
+   "10": {
+    "id": 32022,
+    "name_jp": "カエンジシBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Bb/032022_P_KAENJISHIBREAK.jpg"
+   },
+   "11": {
+    "id": 32023,
+    "name_jp": "ボルケニオン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032023_P_BORUKENION.jpg"
+   },
+   "12": {
+    "id": 32024,
+    "name_jp": "ボルケニオンEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032024_P_BORUKENIONEX.jpg"
+   },
+   "13": {
+    "id": 32025,
+    "name_jp": "カラナクシ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032025_P_KARANAKUSHI.jpg"
+   },
+   "14": {
+    "id": 32026,
+    "name_jp": "トリトドン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032026_P_TORITODON.jpg"
+   },
+   "15": {
+    "id": 32027,
+    "name_jp": "ミジュマル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032027_P_MIJUMARU.jpg"
+   },
+   "16": {
+    "id": 32028,
+    "name_jp": "フタチマル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032028_P_FUTACHIMARU.jpg"
+   },
+   "17": {
+    "id": 32029,
+    "name_jp": "ダイケンキ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032029_P_DAIKENKI.jpg"
+   },
+   "18": {
+    "id": 32030,
+    "name_jp": "ウデッポウ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032030_P_UDEPPOU.jpg"
+   },
+   "19": {
+    "id": 32031,
+    "name_jp": "ブロスター",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032031_P_BUROSUTA.jpg"
+   },
+   "20": {
+    "id": 32032,
+    "name_jp": "ブロスターBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Bb/032032_P_BUROSUTABREAK.jpg"
+   },
+   "21": {
+    "id": 32033,
+    "name_jp": "バチュル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032033_P_BACHURU.jpg"
+   },
+   "22": {
+    "id": 32034,
+    "name_jp": "デンチュラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032034_P_DENCHURA.jpg"
+   },
+   "23": {
+    "id": 32035,
+    "name_jp": "フワンテ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032035_P_FUWANTE.jpg"
+   },
+   "24": {
+    "id": 32036,
+    "name_jp": "フワライド",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032036_P_FUWARAIDO.jpg"
+   },
+   "25": {
+    "id": 32037,
+    "name_jp": "ヒトモシ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032037_P_HITOMOSHI.jpg"
+   },
+   "26": {
+    "id": 32038,
+    "name_jp": "ランプラー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032038_P_RANPURA.jpg"
+   },
+   "27": {
+    "id": 32039,
+    "name_jp": "シャンデラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032039_P_SHANDERA.jpg"
+   },
+   "28": {
+    "id": 32040,
+    "name_jp": "ノズパス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032040_P_NOZUPASU.jpg"
+   },
+   "29": {
+    "id": 32041,
+    "name_jp": "ダイノーズ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032041_P_DAINOZU.jpg"
+   },
+   "30": {
+    "id": 32042,
+    "name_jp": "グレッグル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032042_P_GUREGGURU.jpg"
+   },
+   "31": {
+    "id": 32043,
+    "name_jp": "ドクロッグ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032043_P_DOKUROGGU.jpg"
+   },
+   "32": {
+    "id": 32044,
+    "name_jp": "ハガネールEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032044_P_HAGANERUEX.jpg"
+   },
+   "33": {
+    "id": 32045,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032045_P_MHAGANERUEX.jpg"
+   },
+   "34": {
+    "id": 32046,
+    "name_jp": "タテトプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032046_P_TATETOPUSU.jpg"
+   },
+   "35": {
+    "id": 32047,
+    "name_jp": "トリデプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032047_P_TORIDEPUSU.jpg"
+   },
+   "36": {
+    "id": 32048,
+    "name_jp": "ギアル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032048_P_GIARU.jpg"
+   },
+   "37": {
+    "id": 32049,
+    "name_jp": "ギギアル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032049_P_GIGIARU.jpg"
+   },
+   "38": {
+    "id": 32050,
+    "name_jp": "ギギギアル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032050_P_GIGIGIARU.jpg"
+   },
+   "39": {
+    "id": 32051,
+    "name_jp": "コバルオン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032051_P_KOBARUON.jpg"
+   },
+   "40": {
+    "id": 32052,
+    "name_jp": "クレッフィ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032052_P_KUREFFI.jpg"
+   },
+   "41": {
+    "id": 32053,
+    "name_jp": "ゼルネアス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032053_P_ZERUNEASU.jpg"
+   },
+   "42": {
+    "id": 32054,
+    "name_jp": "ゼルネアスBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Bb/032054_P_ZERUNEASUBREAK.jpg"
+   },
+   "43": {
+    "id": 32055,
+    "name_jp": "クリムガン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032055_P_KURIMUGAN.jpg"
+   },
+   "44": {
+    "id": 32056,
+    "name_jp": "エイパム",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032056_P_EIPAMU.jpg"
+   },
+   "45": {
+    "id": 32057,
+    "name_jp": "エテボース",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032057_P_ETEBOSU.jpg"
+   },
+   "46": {
+    "id": 32058,
+    "name_jp": "ヤヤコマ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032058_P_YAYAKOMA.jpg"
+   },
+   "47": {
+    "id": 32059,
+    "name_jp": "ヒノヤコマ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032059_P_HINOYAKOMA.jpg"
+   },
+   "48": {
+    "id": 32060,
+    "name_jp": "ファイアロー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032060_P_FAIARO.jpg"
+   },
+   "49": {
+    "id": 32061,
+    "name_jp": "たての化石 タテトプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032061_T_TATENOKASEKITATETOPUSU.jpg"
+   },
+   "50": {
+    "id": 32062,
+    "name_jp": "スペシャルチャージ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032062_T_SUPESHARUCHAJI.jpg"
+   },
+   "51": {
+    "id": 32063,
+    "name_jp": "欲張りダイス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032063_T_YOKUBARIDAISU.jpg"
+   },
+   "52": {
+    "id": 32064,
+    "name_jp": "ハガネールソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032064_T_HAGANERUSOURURINKU.jpg"
+   },
+   "53": {
+    "id": 32065,
+    "name_jp": "ニンジャごっこ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032065_T_NINJAGOKKO.jpg"
+   },
+   "54": {
+    "id": 32066,
+    "name_jp": "ポケモンレンジャー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/032066_T_POKEMONRENJA.jpg"
+   },
+   "55": {
+    "id": 35850,
+    "name_jp": "ボルケニオンEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/035850_P_BORUKENIONEX.jpg"
+   },
+   "56": {
+    "id": 35851,
+    "name_jp": "ハガネールEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/035851_P_HAGANERUEX.jpg"
+   },
+   "57": {
+    "id": 35852,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/035852_P_MHAGANERUEX.jpg"
+   },
+   "58": {
+    "id": 35853,
+    "name_jp": "ポケモンレンジャー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Bb/035853_T_POKEMONRENJA.jpg"
+   }
+  },
+  "xy11-cruel-traitor": {
+   "1": {
+    "id": 32067,
+    "name_jp": "モンジャラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032067_P_MONJARA.jpg"
+   },
+   "2": {
+    "id": 32068,
+    "name_jp": "モジャンボ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032068_P_MOJANBO.jpg"
+   },
+   "3": {
+    "id": 32069,
+    "name_jp": "ハネッコ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032069_P_HANEKKO.jpg"
+   },
+   "4": {
+    "id": 32070,
+    "name_jp": "ポポッコ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032070_P_POPOKKO.jpg"
+   },
+   "5": {
+    "id": 32071,
+    "name_jp": "ワタッコ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032071_P_WATAKKO.jpg"
+   },
+   "6": {
+    "id": 32072,
+    "name_jp": "ヤンヤンマ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032072_P_YANYANMA.jpg"
+   },
+   "7": {
+    "id": 32073,
+    "name_jp": "メガヤンマ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032073_P_MEGAYANMA.jpg"
+   },
+   "8": {
+    "id": 32074,
+    "name_jp": "メガヤンマBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Br/032074_P_MEGAYANMABREAK.jpg"
+   },
+   "9": {
+    "id": 32075,
+    "name_jp": "メラルバ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032075_P_MERARUBA.jpg"
+   },
+   "10": {
+    "id": 32076,
+    "name_jp": "ウルガモス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032076_P_URUGAMOSU.jpg"
+   },
+   "11": {
+    "id": 32077,
+    "name_jp": "ヒコザル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032077_P_HIKOZARU.jpg"
+   },
+   "12": {
+    "id": 32078,
+    "name_jp": "モウカザル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032078_P_MOUKAZARU.jpg"
+   },
+   "13": {
+    "id": 32079,
+    "name_jp": "ゴウカザル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032079_P_GOUKAZARU.jpg"
+   },
+   "14": {
+    "id": 32080,
+    "name_jp": "マンタイン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032080_P_MANTAIN.jpg"
+   },
+   "15": {
+    "id": 32081,
+    "name_jp": "カチコール",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032081_P_KACHIKORU.jpg"
+   },
+   "16": {
+    "id": 32082,
+    "name_jp": "クレベース",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032082_P_KUREBESU.jpg"
+   },
+   "17": {
+    "id": 32083,
+    "name_jp": "メリープ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032083_P_MERIPU.jpg"
+   },
+   "18": {
+    "id": 32084,
+    "name_jp": "モココ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032084_P_MOKOKO.jpg"
+   },
+   "19": {
+    "id": 32085,
+    "name_jp": "デンリュウ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032085_P_DENRYUU.jpg"
+   },
+   "20": {
+    "id": 32086,
+    "name_jp": "ニドラン♂",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032086_P_NIDORAN.jpg"
+   },
+   "21": {
+    "id": 32087,
+    "name_jp": "ニドリーノ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032087_P_NIDORINO.jpg"
+   },
+   "22": {
+    "id": 32088,
+    "name_jp": "ニドキング",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032088_P_NIDOKINGU.jpg"
+   },
+   "23": {
+    "id": 32089,
+    "name_jp": "フーパ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032089_P_FUPA.jpg"
+   },
+   "24": {
+    "id": 32090,
+    "name_jp": "マンキー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032090_P_MANKI.jpg"
+   },
+   "25": {
+    "id": 32091,
+    "name_jp": "オコリザル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032091_P_OKORIZARU.jpg"
+   },
+   "26": {
+    "id": 32092,
+    "name_jp": "アノプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032092_P_ANOPUSU.jpg"
+   },
+   "27": {
+    "id": 32093,
+    "name_jp": "アーマルド",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032093_P_AMARUDO.jpg"
+   },
+   "28": {
+    "id": 32094,
+    "name_jp": "ニューラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032094_P_NYURA.jpg"
+   },
+   "29": {
+    "id": 32095,
+    "name_jp": "マニューラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032095_P_MANYURA.jpg"
+   },
+   "30": {
+    "id": 32096,
+    "name_jp": "ミカルゲ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032096_P_MIKARUGE.jpg"
+   },
+   "31": {
+    "id": 32097,
+    "name_jp": "コマタナ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032097_P_KOMATANA.jpg"
+   },
+   "32": {
+    "id": 32098,
+    "name_jp": "キリキザン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032098_P_KIRIKIZAN.jpg"
+   },
+   "33": {
+    "id": 32099,
+    "name_jp": "イベルタル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032099_P_IBERUTARU.jpg"
+   },
+   "34": {
+    "id": 32100,
+    "name_jp": "イベルタルBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Br/032100_P_IBERUTARUBREAK.jpg"
+   },
+   "35": {
+    "id": 32101,
+    "name_jp": "マギアナEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032101_P_MAGIANAEX.jpg"
+   },
+   "36": {
+    "id": 32102,
+    "name_jp": "マリル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032102_P_MARIRU.jpg"
+   },
+   "37": {
+    "id": 32103,
+    "name_jp": "マリルリ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032103_P_MARIRURI.jpg"
+   },
+   "38": {
+    "id": 32104,
+    "name_jp": "サーナイトEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032104_P_SANAITOEX.jpg"
+   },
+   "39": {
+    "id": 32105,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032105_P_MSANAITOEX.jpg"
+   },
+   "40": {
+    "id": 32106,
+    "name_jp": "モノズ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032106_P_MONOZU.jpg"
+   },
+   "41": {
+    "id": 32107,
+    "name_jp": "ジヘッド",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032107_P_JIHEDDO.jpg"
+   },
+   "42": {
+    "id": 32108,
+    "name_jp": "サザンドラ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032108_P_SAZANDORA.jpg"
+   },
+   "43": {
+    "id": 32109,
+    "name_jp": "サザンドラBREAK",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/legend/XY11-Br/032109_P_SAZANDORABREAK.jpg"
+   },
+   "44": {
+    "id": 32110,
+    "name_jp": "ニャース",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032110_P_NYASU.jpg"
+   },
+   "45": {
+    "id": 32111,
+    "name_jp": "ペルシアン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032111_P_PERUSHIAN.jpg"
+   },
+   "46": {
+    "id": 32112,
+    "name_jp": "ワシボン",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032112_P_WASHIBON.jpg"
+   },
+   "47": {
+    "id": 32113,
+    "name_jp": "ウォーグル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032113_P_UOGURU.jpg"
+   },
+   "48": {
+    "id": 32114,
+    "name_jp": "ルチャブル",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032114_P_RUCHABURU.jpg"
+   },
+   "49": {
+    "id": 32115,
+    "name_jp": "ツメの化石 アノプス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032115_T_TSUMENOKASEKIANOPUSU.jpg"
+   },
+   "50": {
+    "id": 32116,
+    "name_jp": "スペシャルチャージ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032116_T_SUPESHARUCHAJI.jpg"
+   },
+   "51": {
+    "id": 32117,
+    "name_jp": "欲張りダイス",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032117_T_YOKUBARIDAISU.jpg"
+   },
+   "52": {
+    "id": 32118,
+    "name_jp": "サーナイトソウルリンク",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032118_T_SANAITOSOURURINKU.jpg"
+   },
+   "53": {
+    "id": 32119,
+    "name_jp": "ニンジャごっこ",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032119_T_NINJAGOKKO.jpg"
+   },
+   "54": {
+    "id": 32120,
+    "name_jp": "ポケモンレンジャー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/032120_T_POKEMONRENJA.jpg"
+   },
+   "55": {
+    "id": 35854,
+    "name_jp": "マギアナEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/035854_P_MAGIANAEX.jpg"
+   },
+   "56": {
+    "id": 35855,
+    "name_jp": "サーナイトEX",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/035855_P_SANAITOEX.jpg"
+   },
+   "57": {
+    "id": 35856,
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/035856_P_MSANAITOEX.jpg"
+   },
+   "58": {
+    "id": 35857,
+    "name_jp": "ポケモンレンジャー",
+    "image": "https://www.pokemon-card.com/assets/images/card_images/large/XY11-Br/035857_T_POKEMONRENJA.jpg"
+   }
+  }
+ }
+}

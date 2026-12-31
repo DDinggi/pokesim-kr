@@ -282,7 +282,7 @@
     },
     "start_deck": {
       "type": "object",
-      "description": "type='starter'(스타트 덱 100) 전용. 박스/팩 봉입률이 아니라 '100개 일반 덱 + 특수 덱 + 골드 변형 덱 중 1개 무작위' 제품. 대표카드는 ex/메가 ex 기반 추정(공식 덱 구성 비공개).",
+      "description": "type='starter'(스타트 덱 100) 전용. 박스/팩 봉입률이 아니라 '100개 일반 덱 + 특수 덱 + 골드 변형 덱 중 1개 무작위' 제품. 대표카드 산정 근거는 세트별 _source와 disclaimer_ko에 적는다.",
       "required": ["rep_card_nums", "special_rep_card_nums", "special_deck_rate", "_source", "_estimated_at"],
       "properties": {
         "deck_count": { "type": "integer", "minimum": 1, "description": "총 덱 수(일반 + 특수)." },
@@ -305,6 +305,7 @@
           "items": { "type": "string" },
           "description": "골드 변형 덱(001번) 대표카드 card_num 목록(#766 MUR)."
         },
+        "disclaimer_ko": { "type": "string", "description": "덱 뽑기 화면 하단 안내 문구. 생략 시 기본 문구." },
         "_source": { "type": "string" },
         "_estimated_at": { "type": "string", "format": "date" }
       }
