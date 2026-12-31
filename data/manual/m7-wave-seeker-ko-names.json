@@ -594,10 +594,10 @@
   {
    "number": 74,
    "rarity_jp": "U",
-   "name_ko": "키즈나의 타스키",
+   "name_ko": "유대의띠",
    "name_jp": "きずなのタスキ",
-   "status": "provisional",
-   "note": "자동 음역. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB BS2026012074 (한국판 번호 74)"
   },
   {
    "number": 75,
@@ -620,16 +620,16 @@
    "rarity_jp": "U",
    "name_ko": "리포터",
    "name_jp": "レポーター",
-   "status": "provisional",
-   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB BS2026012075 (한국판 번호 75)"
   },
   {
    "number": 78,
    "rarity_jp": "U",
-   "name_ko": "파이트 아레나",
+   "name_ko": "파이팅 아레나",
    "name_jp": "ファイトアリーナ",
-   "status": "provisional",
-   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB BS2026012078 (한국판 번호 78)"
   },
   {
    "number": 79,
@@ -802,10 +802,10 @@
   {
    "number": 100,
    "rarity_jp": "SR",
-   "name_ko": "키즈나의 타스키",
+   "name_ko": "유대의띠",
    "name_jp": "きずなのタスキ",
-   "status": "provisional",
-   "note": "자동 음역. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB 일반판(BS2026012074) 이름. 한국판 고레어 번호는 공식 미등록이라 일본 번호 유지"
   },
   {
    "number": 101,
@@ -828,16 +828,16 @@
    "rarity_jp": "SR",
    "name_ko": "리포터",
    "name_jp": "レポーター",
-   "status": "provisional",
-   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB 일반판(BS2026012075) 이름. 한국판 고레어 번호는 공식 미등록이라 일본 번호 유지"
   },
   {
    "number": 104,
    "rarity_jp": "SR",
-   "name_ko": "파이트 아레나",
+   "name_ko": "파이팅 아레나",
    "name_jp": "ファイトアリーナ",
-   "status": "provisional",
-   "note": "2차 검색 요약. 공식 DB 등록 시 교체"
+   "status": "verified-official-korean-db",
+   "note": "한국 공식 DB 일반판(BS2026012078) 이름. 한국판 고레어 번호는 공식 미등록이라 일본 번호 유지"
   },
   {
    "number": 105,
@@ -919,5 +919,6 @@
    "status": "verified-official-image",
    "note": "한국 공식 상품 페이지(pokemoncard.co.kr/card/1004)의 2026-12-04 공개 카드 소개 이미지에서 확인"
   }
- ]
+ ],
+ "updated": "2026-12-31"
 }
